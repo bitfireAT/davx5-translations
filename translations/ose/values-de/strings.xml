@@ -544,4 +544,26 @@
     <string name="debug_info_find_help_issues_action">Aktuelle Themen anzeigen</string>
     <string name="debug_info_find_help_manual">&lt;b&gt;Technische Informationen&lt;/b&gt; finden</string>
     <string name="debug_info_find_help_manual_action">Handbuch öffnen</string>
+    <string name="permissions_contacts_manage_toast">%1$s wählen und Zugang aktivieren</string>
+    <string name="app_settings_experimental_title">Experimentell</string>
+    <string name="accounts_check_title">Konten prüfen und reparieren</string>
+    <string name="accounts_check_summary">Status der Android-Konten anzeigen</string>
+    <string name="accounts_check_android_accounts">Android-Konten</string>
+    <string name="accounts_check_explanation"><![CDATA[%1$s verwendet Android-Konten, um deine Kontakte, Kalender und Aufgaben für andere Apps verfügbar zu machen. Sobald ein App-Konto synchronisiert wird, erstellt %1$s ein Android-Konto, das mit diesem verknüpft ist. Konten, die mit älteren Versionen von %1$s erstellt wurden, sind sogenannte Legacy-Konten, die ausschließlich aus einem Android-Konto bestehen. <a href="%2$s">Das Handbuch</a> erklärt jeden Status und wie man Daten exportieren kann.]]></string>
+    <string name="accounts_check_status">Status der Android-Konten</string>
+    <string name="accounts_check_legacy_account">(überholtes Konto)</string>
+    <string name="accounts_check_links_to_db_account">(verknüpft zum App-Konto)</string>
+    <string name="accounts_check_missing_db_account">Link zu nicht vorhandenem App-Konto</string>
+    <string name="accounts_check_empty">Keine Android-Konten gefunden.</string>
+    <string name="accounts_check_delete_title">Android-Konto löschen?</string>
+    <string name="accounts_check_delete_text"><![CDATA[Lokale Daten des Android-Kontos %1$s (zum Beispiel Kalender und Aufgabenlisten) werden von diesem Gerät entfernt. Stellen sie sicher, dass ein <a href="%2$s">Backup</a> der noch benötigten Daten vorhanden ist.]]></string>
+    <string name="debug_info_view_remote_resource">Anzeigen</string>
+    <string name="debug_info_can_not_download_resource">Recource kann nicht heruntergeladen werden</string>
+    <string name="sync_error_authentication_failed_title">Authentifikation ist gescheitert</string>
+    <string name="sync_error_authentication_failed_update">Der Server hat ihre Anmeldedaten abgelehnt. Tippen sie zum Updaten.</string>
+    <string name="sync_error_authentication_failed_contact_admin">Der Server hat ihre Anmeldedaten abgelehnt. Diese sind in der App gesperrt, kontaktieren sie bitte ihren Administrator.</string>
+    <string name="sync_error_account_unavailable">Das Konto konnte nicht zur Synchronisation vorbereitet werden</string>
+    <string name="new_account_system_setting_name">Neues Konto-Sytem</string>
+    <string name="new_account_system_setting_summary_on">Neue Konten werden in der Datenbank angelegt (experimentell)</string>
+    <string name="new_account_system_setting_summary_off">Neue Konten werden als Android-Konten angelegt (überholt)</string>
 </resources>
