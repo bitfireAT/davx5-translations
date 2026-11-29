@@ -582,4 +582,5 @@
     <string name="new_account_system_setting_name">Nový systém účtů</string>
     <string name="new_account_system_setting_summary_on">Nové účty jsou vytvořeny v databázi (experimentální)</string>
     <string name="new_account_system_setting_summary_off">Nové účty jsou vytvořeny jako účty systému Android (zastaralé)</string>
+    <string name="webdav_mounts_browse_files">Procházet soubory</string>
 </resources>
