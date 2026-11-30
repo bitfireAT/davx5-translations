@@ -542,7 +542,7 @@
     <string name="permissions_contacts_manage_toast">选择 %1$s 并允许访问</string>
     <string name="debug_info_view_remote_resource">查看</string>
     <string name="debug_info_can_not_download_resource">无法下载资源</string>
-    <string name="accounts_check_title">检查并修复账户</string>
+    <string name="accounts_check_title">Android 账户</string>
     <string name="accounts_check_summary">显示 Android 账户状态</string>
     <string name="accounts_check_explanation"><![CDATA[%1$s 使用 Android 账户来使你的联系人、日历和任务对其他账户可用。 应用账户一同步，%1$s 就创建一个关联它的 Android 账户。用旧版 %1$s 创建的账户是仅由单一 Android 账户所组成的老式账户。<a href="%2$s">该手册</a> 解释了每个状态以及如何导出你的数据。]]></string>
     <string name="accounts_check_status">Android 账户状态</string>
@@ -558,4 +558,14 @@
     <string name="accounts_check_delete_text"><![CDATA[将从这台设备删除 Android 账户 %1$s 的本地数据（比如日历和任务列表）。确保您有仍需要的数据的 <a href="%2$s">备份</a>。]]></string>
     <string name="sync_error_account_unavailable">无法使账户为同步做好准备</string>
     <string name="webdav_mounts_browse_files">浏览文件</string>
+    <string name="accounts_check_action">检查 Android 账户</string>
+    <string name="accounts_check_problems">一些 Android 账户关联到不存在的应用账户。</string>
+    <plurals name="accounts_check_problems_count">
+        <item quantity="one">%d аккаунт Android привязан к аккаунту приложения, которого не существует.</item>
+        <item quantity="few">%d аккаунта Android привязаны к аккаунтам приложений, которых не существует.</item>
+        <item quantity="many">%d аккаунтов Android привязаны к аккаунтам приложений, которых не существует.</item>
+        <item quantity="other">%d 个 Android 账户关联到不存在的应用账户。</item>
+    </plurals>
+    <string name="accounts_check_android_account_name_taken">已经有这个名称的 Android 账户。</string>
+    <string name="accounts_check_show">显示</string>
 </resources>
