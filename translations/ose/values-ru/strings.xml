@@ -565,7 +565,7 @@
     <string name="sync_error_authentication_failed_contact_admin">Сервер отклонил ваши учетные данные для авторизации. Их заблокировали на стороне приложения, поэтому обратитесь к администратору.</string>
     <string name="debug_info_can_not_download_resource">Не удалось загрузить ресурс</string>
     <string name="debug_info_view_remote_resource">Просмотр</string>
-    <string name="accounts_check_title">Проверка и восстановление акаунтов</string>
+    <string name="accounts_check_title">Аккаунты Android</string>
     <string name="accounts_check_summary">Отображает статус аккаунтов Android</string>
     <string name="accounts_check_explanation"><![CDATA[%1$s использует аккаунты Android, чтобы обеспечить доступ других приложений к вашим контактам, календарям и задачам. Как только аккаунт приложения синхронизируется, %1$s создает аккаунт Android, связанный с ним. Аккаунты, созданные в более старых версиях %1$s, являются устаревшими и состоят исключительно из аккаунта Android. <a href="%2$s">В руководстве</a> подробно описаны все статусы и способы экспорта данных.]]></string>
     <string name="accounts_check_status">Статус аккаунтов Android</string>
@@ -581,4 +581,14 @@
     <string name="accounts_check_delete_text"><![CDATA[Локальные данные аккаунта Android %1$s (например, календари и списки задач) будут удалены с этого устройства. Убедитесь, что у вас есть <a href="%2$s">резервная копия</a> данных, которые вам по-прежнему нужны.]]></string>
     <string name="sync_error_account_unavailable">Не удалось подготовить аккаунт к синхронизации</string>
     <string name="webdav_mounts_browse_files">Обзор файлов</string>
+    <string name="accounts_check_problems">Некоторые аккаунты Android привязаны к аккаунтам приложений, которые не существуют.</string>
+    <plurals name="accounts_check_problems_count">
+        <item quantity="one">%d аккаунт Android привязан к аккаунту приложения, которого не существует.</item>
+        <item quantity="few">%d аккаунта Android привязаны к аккаунтам приложений, которых не существует.</item>
+        <item quantity="many">%d аккаунтов Android привязаны к аккаунтам приложений, которых не существует.</item>
+        <item quantity="other">%d de conturi Android sunt asociate cu conturi de aplicații ce nu există.</item>
+    </plurals>
+    <string name="accounts_check_android_account_name_taken">Уже существует аккаунт Android с таким названием.</string>
+    <string name="accounts_check_show">Показать</string>
+    <string name="accounts_check_action">Проверить аккаунты Android</string>
 </resources>
