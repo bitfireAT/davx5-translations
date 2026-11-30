@@ -549,7 +549,7 @@
     <string name="permissions_contacts_manage_toast">Vælg %1$s, og giv adgang</string>
     <string name="debug_info_view_remote_resource">Vis</string>
     <string name="debug_info_can_not_download_resource">Ressourcen kan ikke hentes</string>
-    <string name="accounts_check_title">Tjek og reparer konti</string>
+    <string name="accounts_check_title">Android-konti</string>
     <string name="accounts_check_summary">Viser status for Android-konti</string>
     <string name="accounts_check_explanation"><![CDATA[%1$s bruger Android-konti til at gøre dine kontakter, kalendere og opgaver tilgængelige for andre apps. Så snart en app-konto synkroniseres, opretter %1$s en Android-konto, der peger på den. Konti, der er oprettet med tidligere versioner af %1$s, er ældre konti, der kun består af en Android-konto. <a href="%2$s">Manualen</a> forklarer hver status, og hvordan du eksporterer dine data.]]></string>
     <string name="accounts_check_status">Status for Android-konti</string>
@@ -564,4 +564,14 @@
     <string name="accounts_check_delete_title">Vil du slette Android-kontoen?</string>
     <string name="accounts_check_delete_text"><![CDATA[Lokale data for Android-kontoen %1$s (f.eks. kalendere og opgavelister) fjernes fra denne enhed. Sørg for, at du har en <a href="%2$s">sikkerhedskopi</a> af de data, du stadig har brug for.]]></string>
     <string name="sync_error_account_unavailable">Kontoen kunne ikke klargøres til synkronisering</string>
+    <string name="webdav_mounts_browse_files">Gennemse filer</string>
+    <string name="accounts_check_action">Tjek Android-konti</string>
+    <string name="accounts_check_problems">Nogle Android-konti peger på app-konti, der ikke findes.</string>
+    <plurals name="accounts_check_problems_count">
+        <item quantity="one">%d Android-konto peger på en app-konto, der ikke findes.</item>
+        <item quantity="many">%d de comptes d\'Android estan vinculats a comptes d\'aplicació que no existeixen.</item>
+        <item quantity="other">%d Android-konti peger på app-konti, der ikke findes.</item>
+    </plurals>
+    <string name="accounts_check_android_account_name_taken">Der findes allerede en Android-konto med dette navn.</string>
+    <string name="accounts_check_show">Vis</string>
 </resources>
