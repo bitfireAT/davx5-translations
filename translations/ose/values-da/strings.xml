@@ -551,7 +551,6 @@
     <string name="debug_info_can_not_download_resource">Ressourcen kan ikke hentes</string>
     <string name="accounts_check_title">Tjek og reparer konti</string>
     <string name="accounts_check_summary">Viser status for Android-konti</string>
-    <string name="accounts_check_android_accounts">Android-konti</string>
     <string name="accounts_check_explanation"><![CDATA[%1$s bruger Android-konti til at gøre dine kontakter, kalendere og opgaver tilgængelige for andre apps. Så snart en app-konto synkroniseres, opretter %1$s en Android-konto, der peger på den. Konti, der er oprettet med tidligere versioner af %1$s, er ældre konti, der kun består af en Android-konto. <a href="%2$s">Manualen</a> forklarer hver status, og hvordan du eksporterer dine data.]]></string>
     <string name="accounts_check_status">Status for Android-konti</string>
     <string name="accounts_check_legacy_account">(ældre konto)</string>

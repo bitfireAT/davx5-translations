@@ -569,7 +569,6 @@
     <string name="app_settings_experimental_title">Experimentální</string>
     <string name="accounts_check_title">Zkontrolovat a opravit účty</string>
     <string name="accounts_check_summary">Zobrazí stav účtů v systému Android</string>
-    <string name="accounts_check_android_accounts">Účty Android</string>
     <string name="accounts_check_explanation"><![CDATA[%1$s používá účty systému Android pro umožnění přístupu ke kontaktům, kalendářům a úkolům ostatním aplikacím. Jakmile je účet aplikace synchronizován, %1$s vytvoří účet v systému Android, který je s ním propojen. Účty, které byly vytvořeny ve starších verzích aplikace %1$s jsou účty staršího typu, které obsahují pouze účet v systému Android. <a href="%2$s">Příručka</a> popisuje každý stav a jak exportovat svá data.]]></string>
     <string name="accounts_check_status">Stav účtů Android</string>
     <string name="accounts_check_legacy_account">(starší účet)</string>

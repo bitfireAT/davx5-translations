@@ -560,7 +560,6 @@
     <string name="debug_info_can_not_download_resource">Nu se poate descărca resursa</string>
     <string name="accounts_check_title">Verificarea și repararea conturilor</string>
     <string name="accounts_check_summary">Afișează starea conturilor Android</string>
-    <string name="accounts_check_android_accounts">Conturi Android</string>
     <string name="accounts_check_explanation"><![CDATA[%1$s folosește conturile Android pentru a pune contactele, calendarul și sarcinile la dispoziția altor aplicații. De îndată ce un cont de aplicație este sincronizat, %1$s creează un cont Android care face legătura cu acesta. Conturile create cu versiuni mai vechi de %1$s sunt conturi moștenite care constau doar dintr-un cont Android. <a href="%2$s">Manualul</a> explică fiecare stare și cum să exporți datele.]]></string>
     <string name="accounts_check_status">Starea conturilor Android</string>
     <string name="accounts_check_legacy_account">(cont moștenit)</string>

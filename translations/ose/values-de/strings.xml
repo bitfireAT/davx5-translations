@@ -548,7 +548,6 @@
     <string name="app_settings_experimental_title">Experimentell</string>
     <string name="accounts_check_title">Konten prüfen und reparieren</string>
     <string name="accounts_check_summary">Status der Android-Konten anzeigen</string>
-    <string name="accounts_check_android_accounts">Android-Konten</string>
     <string name="accounts_check_explanation"><![CDATA[%1$s verwendet Android-Konten, um deine Kontakte, Kalender und Aufgaben für andere Apps verfügbar zu machen. Sobald ein App-Konto synchronisiert wird, erstellt %1$s ein Android-Konto, das mit diesem verknüpft ist. Konten, die mit älteren Versionen von %1$s erstellt wurden, sind sogenannte Legacy-Konten, die ausschließlich aus einem Android-Konto bestehen. <a href="%2$s">Das Handbuch</a> erklärt jeden Status und wie man Daten exportieren kann.]]></string>
     <string name="accounts_check_status">Status der Android-Konten</string>
     <string name="accounts_check_legacy_account">(überholtes Konto)</string>

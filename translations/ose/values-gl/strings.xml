@@ -553,7 +553,6 @@
     <string name="app_settings_experimental_title">Experimental</string>
     <string name="accounts_check_title">Comprobar e reparar contas</string>
     <string name="accounts_check_summary">Mostra o estado das contas Android</string>
-    <string name="accounts_check_android_accounts">Contas Android</string>
     <string name="accounts_check_explanation"><![CDATA[%1$s utiliza as contas de Android para facer que os contactos, calendarios e tarefas estean dispoñibles para outras aplicacións. Ao sincronizarse a conta dunha app, %1$s crea unha conta Android que se liga a ela. As contas que se crearon con versións anteriores de %1$s son contas remanentes que consisten só dunha conta Android. No <a href="%2$s">manual</a> describe cada estado e como podes exportar os teus datos.]]></string>
     <string name="accounts_check_status">Estado das contas Android</string>
     <string name="accounts_check_legacy_account">(conta remanente)</string>
