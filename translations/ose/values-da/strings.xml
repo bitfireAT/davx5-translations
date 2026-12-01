@@ -574,4 +574,5 @@
     </plurals>
     <string name="accounts_check_android_account_name_taken">Der findes allerede en Android-konto med dette navn.</string>
     <string name="accounts_check_show">Vis</string>
+    <string name="activity_not_found">Der blev ikke fundet nogen app, der kan udføre handlingen</string>
 </resources>
