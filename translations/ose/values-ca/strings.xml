@@ -583,4 +583,5 @@
     </plurals>
     <string name="accounts_check_android_account_name_taken">Ja existeix un compte d\'Android amb aquest nom.</string>
     <string name="accounts_check_show">Mostra</string>
+    <string name="activity_not_found">No s\'ha trobat cap aplicació per efectuar aquesta acció</string>
 </resources>
