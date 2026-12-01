@@ -558,7 +558,7 @@
     <string name="permissions_contacts_manage_toast">Selectează %1$s și activează accesul</string>
     <string name="debug_info_view_remote_resource">Vizualizare</string>
     <string name="debug_info_can_not_download_resource">Nu se poate descărca resursa</string>
-    <string name="accounts_check_title">Verificarea și repararea conturilor</string>
+    <string name="accounts_check_title">Conturi Android</string>
     <string name="accounts_check_summary">Afișează starea conturilor Android</string>
     <string name="accounts_check_explanation"><![CDATA[%1$s folosește conturile Android pentru a pune contactele, calendarul și sarcinile la dispoziția altor aplicații. De îndată ce un cont de aplicație este sincronizat, %1$s creează un cont Android care face legătura cu acesta. Conturile create cu versiuni mai vechi de %1$s sunt conturi moștenite care constau doar dintr-un cont Android. <a href="%2$s">Manualul</a> explică fiecare stare și cum să exporți datele.]]></string>
     <string name="accounts_check_status">Starea conturilor Android</string>
@@ -573,4 +573,15 @@
     <string name="accounts_check_delete_title">Ștergi contul Android?</string>
     <string name="accounts_check_delete_text"><![CDATA[Datele locale ale contului Android %1$s (de exemplu, calendarele și listele de sarcini) vor fi șterse de pe acest dispozitiv. Asigură-te că ai o <a href="%2$s">copie de rezervă</a> a datelor de care ai nevoie.]]></string>
     <string name="sync_error_account_unavailable">Nu s-a putut pregăti contul pentru sincronizare</string>
+    <string name="accounts_check_action">Verifică conturile Android</string>
+    <string name="accounts_check_problems">Unele conturi Android sunt legate de conturi de aplicații ce nu există.</string>
+    <plurals name="accounts_check_problems_count">
+        <item quantity="one">%d cont Android este asociat cu un cont de aplicație ce nu există.</item>
+        <item quantity="few">%d conturi Android sunt asociate cu conturi de aplicații ce nu există.</item>
+        <item quantity="many">%d de comptes d\'Android estan vinculats a comptes d\'aplicació que no existeixen.</item>
+        <item quantity="other">%d de conturi Android sunt asociate cu conturi de aplicații ce nu există.</item>
+    </plurals>
+    <string name="accounts_check_android_account_name_taken">Există deja un cont Android cu acest nume.</string>
+    <string name="accounts_check_show">Afișează</string>
+    <string name="webdav_mounts_browse_files">Răsfoiește fișiere</string>
 </resources>
