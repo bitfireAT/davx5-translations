@@ -568,4 +568,5 @@
     </plurals>
     <string name="accounts_check_android_account_name_taken">已经有这个名称的 Android 账户。</string>
     <string name="accounts_check_show">显示</string>
+    <string name="activity_not_found">未找到执行此操作的应用</string>
 </resources>
