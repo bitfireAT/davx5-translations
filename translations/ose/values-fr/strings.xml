@@ -561,7 +561,7 @@
     <string name="app_settings_experimental_title">Expérimental</string>
     <string name="accounts_check_title">Contrôler et réparer les comptes</string>
     <string name="accounts_check_summary">Affiche l\'état des comptes Android</string>
-    <string name="accounts_check_explanation"><![CDATA[%1$s utilise les comptes Android pour rendre disponibles vos contacts, agendas et tâches aux autres applications. Dès qu\'un compte d\'application est synchronisé, %1$s crée un compte Android qui y est lié. Les comptes créés par des versions précédentes de %1$ sont des comptes hérités qui sont aussi des comptes Android. <a href="%2$s">Le manuel</a> explique chaque état et comment exporter vos données.]]></string>
+    <string name="accounts_check_explanation"><![CDATA[%1$s utilise les comptes Android pour rendre disponibles vos contacts, agendas et tâches aux autres applications. Dès qu\'un compte d\'application est synchronisé, %1$s crée un compte Android qui y est lié. Les comptes créés par des versions précédentes de %1$s sont des comptes hérités qui sont aussi des comptes Android. <a href="%2$s">Le manuel</a> explique chaque état et comment exporter vos données.]]></string>
     <string name="accounts_check_status">État des comptes Android</string>
     <string name="accounts_check_legacy_account">(compte hérité)</string>
     <string name="accounts_check_links_to_db_account">(lien vers le compte applicatif)</string>
