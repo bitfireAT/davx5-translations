@@ -591,4 +591,5 @@
     <string name="accounts_check_android_account_name_taken">Уже существует аккаунт Android с таким названием.</string>
     <string name="accounts_check_show">Показать</string>
     <string name="accounts_check_action">Проверить аккаунты Android</string>
+    <string name="activity_not_found">Приложение для выполнения этого действия не найдено</string>
 </resources>
