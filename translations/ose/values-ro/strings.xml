@@ -584,4 +584,5 @@
     <string name="accounts_check_android_account_name_taken">Există deja un cont Android cu acest nume.</string>
     <string name="accounts_check_show">Afișează</string>
     <string name="webdav_mounts_browse_files">Răsfoiește fișiere</string>
+    <string name="activity_not_found">Nu s-a găsit nicio aplicație care să execute această acțiune</string>
 </resources>
