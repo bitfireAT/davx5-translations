@@ -550,7 +550,7 @@
     <string name="permissions_contacts_manage_toast">Vali %1$s ja luba ligipääs</string>
     <string name="debug_info_view_remote_resource">Vaata</string>
     <string name="debug_info_can_not_download_resource">Ressursi allalaadimine ei õnnestunud</string>
-    <string name="accounts_check_title">Kontrolli kasutajakontosid ning paranda neid</string>
+    <string name="accounts_check_title">Androidi kasutajakontod</string>
     <string name="accounts_check_summary">Näitab Androidi kasutajakontode olekut</string>
     <string name="accounts_check_explanation"><![CDATA[%1$s kasutab Androidi kasutajakontosid, et muuta su kontaktid, kalendrid ja ülesanded teistele rakendustele kättesaadavaks. Kohe peale seda, kui rakenduse konto on sünkroonitud, loob %1$s Androidi kasutajakonto, mis viitab sellele. Kontod, mis loodi vanemate %1$s rakenduse versioonidega, on pärandkontod, mis koosnevad ainult Androidi kasutajakontost. <a href="%2$s">Juhend</a> seletab iga olekut ja seda, kuidas saad oma andmeid eksportida.]]></string>
     <string name="accounts_check_status">Androidi kasutajakontode olek</string>
@@ -566,4 +566,13 @@
     <string name="accounts_check_delete_text"><![CDATA[Androidi „%1$s“ kasutajakonto kohalikud andmed (näiteks kalendrid ja ülesannete loendid) eemaldatakse sellest seadmest. Veendu, et sul on <a href="%2$s">varukoopia</a> andmetest, mida võid veel vaja.]]></string>
     <string name="sync_error_account_unavailable">Konto ettevalmistamine sünkroonimiseks ei õnnestunud</string>
     <string name="webdav_mounts_browse_files">Sirvi faile</string>
+    <string name="activity_not_found">Selle tegevuse jaoks ei leidunud sobivat rakendust</string>
+    <string name="accounts_check_action">Kontrolli Androidi kasutajakontosid</string>
+    <string name="accounts_check_problems">Mõned Androidi kasutajakontod viitavad rakenduse kontodele, mida pole olemas.</string>
+    <plurals name="accounts_check_problems_count">
+        <item quantity="one">%d Androidi kasutajakonto viitab rakenduse kontodele, mida pole olemas.</item>
+        <item quantity="other">%d Androidi kasutajakontot viitavad rakenduse kontodele, mida pole olemas.</item>
+    </plurals>
+    <string name="accounts_check_android_account_name_taken">Sellise nimega Androidi kasutajakonto on juba olemas.</string>
+    <string name="accounts_check_show">Näita</string>
 </resources>
