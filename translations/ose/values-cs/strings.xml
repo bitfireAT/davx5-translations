@@ -567,7 +567,7 @@
     <string name="debug_info_view_remote_resource">Zobrazit</string>
     <string name="debug_info_can_not_download_resource">Nepodařilo se stáhnout zdroj</string>
     <string name="app_settings_experimental_title">Experimentální</string>
-    <string name="accounts_check_title">Zkontrolovat a opravit účty</string>
+    <string name="accounts_check_title">Účty Android</string>
     <string name="accounts_check_summary">Zobrazí stav účtů v systému Android</string>
     <string name="accounts_check_explanation"><![CDATA[%1$s používá účty systému Android pro umožnění přístupu ke kontaktům, kalendářům a úkolům ostatním aplikacím. Jakmile je účet aplikace synchronizován, %1$s vytvoří účet v systému Android, který je s ním propojen. Účty, které byly vytvořeny ve starších verzích aplikace %1$s jsou účty staršího typu, které obsahují pouze účet v systému Android. <a href="%2$s">Příručka</a> popisuje každý stav a jak exportovat svá data.]]></string>
     <string name="accounts_check_status">Stav účtů Android</string>
@@ -582,4 +582,15 @@
     <string name="new_account_system_setting_summary_on">Nové účty jsou vytvořeny v databázi (experimentální)</string>
     <string name="new_account_system_setting_summary_off">Nové účty jsou vytvořeny jako účty systému Android (zastaralé)</string>
     <string name="webdav_mounts_browse_files">Procházet soubory</string>
+    <string name="activity_not_found">Nenalezena žádná aplikace k provedení této akce</string>
+    <string name="accounts_check_action">Zkontrolujte účty Android</string>
+    <string name="accounts_check_problems">Některé účty systému Android odkazují na účty aplikací, které neexistují.</string>
+    <plurals name="accounts_check_problems_count">
+        <item quantity="one">%d účet systému Android odkazuje na účet aplikace, který neexistuje.</item>
+        <item quantity="few">%d účty systému Android odkazují na účty aplikací, které neexistují.</item>
+        <item quantity="many">%d účtů systému Android odkazuje na účty aplikací, které neexistují.</item>
+        <item quantity="other">%d účtů systému Android odkazuje na účty aplikací, které neexistují.</item>
+    </plurals>
+    <string name="accounts_check_android_account_name_taken">Účet systému Android s tímto jménem již existuje.</string>
+    <string name="accounts_check_show">Zobrazit</string>
 </resources>
