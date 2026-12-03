@@ -551,7 +551,7 @@
     <string name="debug_info_view_remote_resource">Ver</string>
     <string name="debug_info_can_not_download_resource">Non se puido descargar o recurso</string>
     <string name="app_settings_experimental_title">Experimental</string>
-    <string name="accounts_check_title">Comprobar e reparar contas</string>
+    <string name="accounts_check_title">Contas Android</string>
     <string name="accounts_check_summary">Mostra o estado das contas Android</string>
     <string name="accounts_check_explanation"><![CDATA[%1$s utiliza as contas de Android para facer que os contactos, calendarios e tarefas estean dispoñibles para outras aplicacións. Ao sincronizarse a conta dunha app, %1$s crea unha conta Android que se liga a ela. As contas que se crearon con versións anteriores de %1$s son contas remanentes que consisten só dunha conta Android. No <a href="%2$s">manual</a> describe cada estado e como podes exportar os teus datos.]]></string>
     <string name="accounts_check_status">Estado das contas Android</string>
@@ -565,4 +565,16 @@
     <string name="new_account_system_setting_name">Novo sistema de contas</string>
     <string name="new_account_system_setting_summary_on">As novas contas créanse na base de datos (experimental)</string>
     <string name="new_account_system_setting_summary_off">As novas contas créanse como contas Android (remanentes)</string>
+    <string name="activity_not_found">Non se atopa unha app para realizar esta acción</string>
+    <string name="accounts_check_action">Comprobar as contas android</string>
+    <string name="accounts_check_problems">Algunhas contas Android ligan a unha conta da app que non existe.</string>
+    <plurals name="accounts_check_problems_count">
+        <item quantity="one">%d conta Android liga a unha conta da app que non existe.</item>
+        <item quantity="few">%d účty systému Android odkazují na účty aplikací, které neexistují.</item>
+        <item quantity="many">%d účtů systému Android odkazuje na účty aplikací, které neexistují.</item>
+        <item quantity="other">%d contas Android ligan a unha conta da app que non existe.</item>
+    </plurals>
+    <string name="accounts_check_android_account_name_taken">Xa hai unha conta Android con este nome.</string>
+    <string name="accounts_check_show">Mostrar</string>
+    <string name="webdav_mounts_browse_files">Ver ficheiros</string>
 </resources>
