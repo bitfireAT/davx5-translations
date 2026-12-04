@@ -558,4 +558,15 @@
     <string name="sync_error_authentication_failed_contact_admin">O servidor rejeitou suas credenciais de acesso. Elas são bloqueadas no app, então por favor, entre em contato com o seu administrador.</string>
     <string name="debug_info_view_remote_resource">Visualizar</string>
     <string name="debug_info_can_not_download_resource">Não é possível baixar o recurso</string>
+    <string name="activity_not_found">Nenhum aplicativo encontrado para executar esta ação</string>
+    <string name="app_settings_experimental_title">Experimental</string>
+    <string name="accounts_check_title">Contas do Android</string>
+    <string name="accounts_check_action">Verifique as contas do Android</string>
+    <string name="accounts_check_summary">Mostrar o status das contas do Android</string>
+    <string name="accounts_check_problems">Algumas contas do Android vinculam-se a contas de aplicativos que não existem.</string>
+    <plurals name="accounts_check_problems_count">
+        <item quantity="one">%d Conta Android conecta-se em uma conta de aplicativo que não existe.</item>
+        <item quantity="many">%d Contas do Android conectam-se em contas de aplicativos que não existem.</item>
+        <item quantity="other">%d Contas do Android conectam-se em contas de aplicativos que não existem.</item>
+    </plurals>
 </resources>
