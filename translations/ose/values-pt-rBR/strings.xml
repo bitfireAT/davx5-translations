@@ -569,4 +569,19 @@
         <item quantity="many">%d Contas do Android conectam-se em contas de aplicativos que não existem.</item>
         <item quantity="other">%d Contas do Android conectam-se em contas de aplicativos que não existem.</item>
     </plurals>
+    <string name="accounts_check_android_account_name_taken">Já existe uma conta do Android com esse nome.</string>
+    <string name="accounts_check_show">Exibir</string>
+    <string name="accounts_check_explanation"><![CDATA[%1$s utiliza contas do Android para disponibilizar os seus contatos, calendários e tarefas a outros aplicativos. Assim que uma conta de aplicativo é sincronizada, %1$s cria uma conta do Android que tem links para ela. Contas que foram criadas com versões mais antigas de %1$s são contas legadas que consistem apenas em uma conta do Android. <a href="%2$s">O manual</a> explica cada status e como exportar seus dados.]]></string>
+    <string name="accounts_check_status">Status das contas Android</string>
+    <string name="accounts_check_legacy_account">(conta legado)</string>
+    <string name="accounts_check_links_to_db_account">(links para conta do aplicativo)</string>
+    <string name="accounts_check_missing_db_account">Links para uma conta de aplicativo não existente</string>
+    <string name="accounts_check_empty">Nenhuma conta do Android encontrada.</string>
+    <string name="accounts_check_delete_title">Excluir essa conta do Android?</string>
+    <string name="accounts_check_delete_text"><![CDATA[Os dados locais da conta %1$s do Android (por exemplo, calendários e listas de tarefas) serão removidos deste dispositivo. Certifique-se de que você tem um <a href="%2$s">backup</a> dos dados que você ainda precisa.]]></string>
+    <string name="webdav_mounts_browse_files">Procurar arquivos</string>
+    <string name="sync_error_account_unavailable">Não foi possível preparar a conta para sincronização</string>
+    <string name="new_account_system_setting_name">Nova conta do sistema</string>
+    <string name="new_account_system_setting_summary_on">Novas contas são criadas em um banco de dados (experimental)</string>
+    <string name="new_account_system_setting_summary_off">Novas contas são criadas como contas do Android (legacy)</string>
 </resources>
