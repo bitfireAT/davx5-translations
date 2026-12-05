@@ -464,4 +464,37 @@
     <string name="login_account_not_added">No se ha podido añadir la cuenta</string>
     <string name="login_finish">Finalizar</string>
     <string name="login_no_client_certificate_optional">Sin certificado de cliente (opcional)</string>
+    <string name="activity_not_found">No se encontró aplicación para realizar esta acción</string>
+    <string name="permissions_local_network_title">Permiso de red local</string>
+    <string name="permissions_local_network_status_off">Acceso denegado a la red local</string>
+    <string name="permissions_local_network_status_on">Acceso a la red local concedido</string>
+    <string name="sync_warning_no_local_network_permission">Acceso a la red local deshabilitado. No podrá sincronizarse con los dispositivos en su red local.</string>
+    <string name="app_settings_experimental_title">Experimental</string>
+    <string name="accounts_check_title">Cuentas Android</string>
+    <string name="accounts_check_action">Comprobar cuentas Android</string>
+    <string name="accounts_check_summary">Muestra el estado de las cuentas Android</string>
+    <string name="accounts_check_problems">Algunas cuentas de Android enlazan a la app cuentas inexistentes.</string>
+    <plurals name="accounts_check_problems_count">
+        <item quantity="one">%d cuenta Android enlaza a una cuenta de aplicación inexistente.</item>
+    </plurals>
+    <string name="accounts_check_android_account_name_taken">Ya existe una cuenta Android con este nombre.</string>
+    <string name="accounts_check_show">Mostrar</string>
+    <string name="accounts_check_status">Estado de cuentas Android</string>
+    <string name="accounts_check_links_to_db_account">(enlaza a cuenta de aplicación)</string>
+    <string name="accounts_check_missing_db_account">Enlaza a una cuenta de aplicación inexistente</string>
+    <string name="accounts_check_empty">No se encontraron cuentas de Android.</string>
+    <string name="accounts_check_delete_title">¿Eliminar cuenta de Android?</string>
+    <string name="login_fastmail_account">Cuenta Fastmail</string>
+    <string name="login_fastmail_sign_in">Iniciar sesión con Fastmail</string>
+    <string name="login_download_button">Descargar DAVx⁵</string>
+    <string name="settings_password">Contraseña o aplicación de contraseña</string>
+    <string name="settings_reauthorize_oauth">Autorizar de nuevo (OAuth)</string>
+    <string name="settings_reauthorize_oauth_summary">Usar cuando el acceso ha sido revocado</string>
+    <string name="settings_reauthorize_oauth_success">Autorización exitosa</string>
+    <string name="create_calendar_time_zone_optional">Zona horaria por defecto (opcional)</string>
+    <string name="collection_datatype_events">eventos</string>
+    <string name="collection_disable_sync_title">¿Desactivar sincronización?</string>
+    <string name="collection_disable_sync_warning">Desactivar la sincronización borrará datos locales de esta colección (%s) en este dispositivo. Los datos en el servidor no se ven afectados.</string>
+    <string name="collection_disable_sync_confirm">Desactivar</string>
+    <string name="collection_synced_items_title">Recuento de ítem local</string>
 </resources>
