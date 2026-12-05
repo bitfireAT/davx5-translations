@@ -380,15 +380,10 @@
     <string name="webdav_add_mount_url">WebDAV URL</string>
     <string name="webdav_add_mount_url_invalid">არასწორი URL</string>
     <string name="webdav_add_mount_authentication">აუთენტიფიკაცია</string>
-    <string name="webdav_add_mount_username">მომხმარებლის სახელი</string>
-    <string name="webdav_add_mount_password">პაროლი</string>
     <string name="webdav_add_mount_add">მიბმის დამატება</string>
     <string name="webdav_add_mount_no_support">WebDAV სერვისი ამ URL-ზე არ არის</string>
     <string name="webdav_remove_mount_title">მიბმის წერტილის ამოშლა</string>
     <string name="webdav_remove_mount_text">კავშირის დეტალები დაიკარგება, მაგრამ ფაილები არ წაიშლება.</string>
-    <string name="webdav_notification_access">მიმდინარეობს WebDAV ფაილზე წვდომა</string>
-    <string name="webdav_notification_download">მიმდინარეობს WebDAV ფაილის გადმოტვირთვა</string>
-    <string name="webdav_notification_upload">მიმდინარეობს WebDAV ფაილის ატვირთვა</string>
     <string name="webdav_provider_root_title">WebDAV-iს მიბმა</string>
     <!--sync-->
   <string name="sync_error_permissions">DAVx⁵-ის უფლებები</string>

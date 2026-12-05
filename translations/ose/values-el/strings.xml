@@ -381,15 +381,10 @@
     <string name="webdav_add_mount_url">WebDAV URL</string>
     <string name="webdav_add_mount_url_invalid">Μη έγκυρο URL</string>
     <string name="webdav_add_mount_authentication">Πιστοποίηση</string>
-    <string name="webdav_add_mount_username">Όνομα χρήστη</string>
-    <string name="webdav_add_mount_password">Κωδικός πρόσβασης</string>
     <string name="webdav_add_mount_add">Προσθήκη βάσης</string>
     <string name="webdav_add_mount_no_support">Δεν υπάρχει υπηρεσία WebDAV σε αυτό το URL</string>
     <string name="webdav_remove_mount_title">Αφαίρεση σημείου προσάρτησης</string>
     <string name="webdav_remove_mount_text">Τα στοιχεία της σύνδεσης θα χαθούν, αλλά δεν θα διαγραφούν αρχεία.</string>
-    <string name="webdav_notification_access">Πρόσβαση σε αρχείο WebDAV</string>
-    <string name="webdav_notification_download">Kαταφόρτωση αρχείου WebDAV</string>
-    <string name="webdav_notification_upload">Ανέβασμα αρχείου WebDAV</string>
     <string name="webdav_provider_root_title">Bάση WebDAV</string>
     <!--sync-->
   <string name="sync_error_permissions">Δικαιώματα DAVx⁵</string>

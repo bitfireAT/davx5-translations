@@ -243,9 +243,6 @@
     <string name="exception_show_details">Показати подробиці</string>
     <!--WebDAV accounts-->
   <string name="webdav_add_mount_authentication">Автентифікація</string>
-    <string name="webdav_add_mount_username">Ім\'я користувача</string>
-    <string name="webdav_add_mount_password">Пароль</string>
-    <string name="webdav_add_mount_username_optional">Ім\'я користувача (необов\'язково)</string>
     <!--sync-->
   <string name="sync_error_permissions">Дозволи DAVx⁵</string>
     <string name="sync_error_permissions_text">Потребує додаткові дозволи</string>

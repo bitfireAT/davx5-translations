@@ -401,15 +401,10 @@
     <string name="webdav_add_mount_url">URL WebDAV</string>
     <string name="webdav_add_mount_url_invalid">URL incorrecte</string>
     <string name="webdav_add_mount_authentication">Authentification</string>
-    <string name="webdav_add_mount_username">Nom d\'utilisateur</string>
-    <string name="webdav_add_mount_password">Mot de passe</string>
     <string name="webdav_add_mount_add">Ajouter un point de montage</string>
     <string name="webdav_add_mount_no_support">Aucun service WebDAV à cette URL</string>
     <string name="webdav_remove_mount_title">Retirer le point de montage</string>
     <string name="webdav_remove_mount_text">Les détails de la connexion seront perdus, mais aucun fichier ne sera supprimé.</string>
-    <string name="webdav_notification_access">Accès au fichier WebDAV</string>
-    <string name="webdav_notification_download">Téléchargement du fichier WebDAV</string>
-    <string name="webdav_notification_upload">Téléversement du fichier WebDAV</string>
     <string name="webdav_provider_root_title">Point de montage WebDAV</string>
     <!--sync-->
   <string name="sync_error_permissions">Autorisations DAVx⁵</string>
@@ -539,8 +534,6 @@
     <string name="debug_info_find_help_manual_action">Ouvrir le Manuel</string>
     <string name="webdav_add_mount_empty_more_info"><![CDATA[Consultez le manuel pour <a href="%1$s">comment fonctionnent les montages WebDAV</a>.]]></string>
     <string name="webdav_add_mount_mountpoint_displayname">Point de montage et nom d’affichage</string>
-    <string name="webdav_add_mount_username_optional">Nom d’utilisateur (facultatif)</string>
-    <string name="webdav_add_mount_password_optional">Mot de passe (facultatif)</string>
     <string name="push_distributor_selection_required_title">Sélection du distributeur requise</string>
     <string name="push_distributor_selection_required_message">Un distributeur UnifiedPush par défaut n’a pas pu être résolu. Touchez pour en sélectionner un.</string>
     <string name="widget_labeled_sync_label">Bouton de synchronisation étiqueté</string>

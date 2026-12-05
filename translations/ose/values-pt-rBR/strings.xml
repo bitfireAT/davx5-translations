@@ -439,17 +439,10 @@
     <string name="webdav_add_mount_url_invalid">URL inválido</string>
     <string name="webdav_add_mount_mountpoint_displayname">Ponto de montagem e nome de exibição</string>
     <string name="webdav_add_mount_authentication">Autenticação</string>
-    <string name="webdav_add_mount_username">Nome do usuário</string>
-    <string name="webdav_add_mount_password">Senha</string>
-    <string name="webdav_add_mount_username_optional">Nome do usuário (opcional)</string>
-    <string name="webdav_add_mount_password_optional">Senha (opcional)</string>
     <string name="webdav_add_mount_add">Adicionar montagem</string>
     <string name="webdav_add_mount_no_support">Nenhum serviço de WebDAV neste URL</string>
     <string name="webdav_remove_mount_title">Remover ponto de montagem</string>
     <string name="webdav_remove_mount_text">Os detalhes da conexão serão perdidos, mas nenhum arquivo será apagado.</string>
-    <string name="webdav_notification_access">Acessando arquivo do WebDAV</string>
-    <string name="webdav_notification_download">Baixando arquivo do WebDAV</string>
-    <string name="webdav_notification_upload">Enviando arquivo do WebDAV</string>
     <string name="webdav_provider_root_title">Montagem WebDAV</string>
     <!--sync-->
   <string name="sync_error_permissions">Permissões do DAVx⁵</string>

@@ -382,15 +382,10 @@
     <string name="webdav_add_mount_url">WebDAV URL</string>
     <string name="webdav_add_mount_url_invalid">Ugyldig URL</string>
     <string name="webdav_add_mount_authentication">Adgangsgodkendelse</string>
-    <string name="webdav_add_mount_username">Brugernavn</string>
-    <string name="webdav_add_mount_password">Adgangskode</string>
     <string name="webdav_add_mount_add">Tilføj monteringspunkt</string>
     <string name="webdav_add_mount_no_support">Ingen WebDAV-tjeneste på denne URL</string>
     <string name="webdav_remove_mount_title">Fjern monteringspunkt</string>
     <string name="webdav_remove_mount_text">Forbindelsesoplysningerne går tabt, men ingen filer bliver slettet.</string>
-    <string name="webdav_notification_access">Åbner WebDAV-fil</string>
-    <string name="webdav_notification_download">Henter WebDAV-fil</string>
-    <string name="webdav_notification_upload">Overfører WebDAV-fil</string>
     <string name="webdav_provider_root_title">WebDAV-monteringspunkt</string>
     <!--sync-->
   <string name="sync_error_permissions">Tilladelser til DAVx⁵</string>
@@ -471,8 +466,6 @@
     <string name="debug_info_can_not_view_resource">Ressourcen kan ikke vises</string>
     <string name="webdav_add_mount_empty_more_info"><![CDATA[Se i manualen, <a href="%1$s">hvordan WebDAV-monteringspunkter virker</a>.]]></string>
     <string name="webdav_add_mount_mountpoint_displayname">Monteringspunkt og visningsnavn</string>
-    <string name="webdav_add_mount_username_optional">Brugernavn (valgfrit)</string>
-    <string name="webdav_add_mount_password_optional">Adgangskode (valgfri)</string>
     <string name="sync_notification_pending_push_title">Synkronisering venter</string>
     <string name="sync_notification_pending_push_message">Data på serveren er ændret</string>
     <string name="widget_labeled_sync_label">Synkroniseringsknap med tekst</string>

@@ -410,15 +410,10 @@
     <string name="webdav_add_mount_url">WebDAV webcím</string>
     <string name="webdav_add_mount_url_invalid">Érvénytelen webcím</string>
     <string name="webdav_add_mount_authentication">Hitelesítés</string>
-    <string name="webdav_add_mount_username">Felhasználónév</string>
-    <string name="webdav_add_mount_password">Jelszó</string>
     <string name="webdav_add_mount_add">Csatolás hozzáadása</string>
     <string name="webdav_add_mount_no_support">Ezen a webcímen nincs WebDAV szolgáltatás</string>
     <string name="webdav_remove_mount_title">Csatolási pont leválasztása</string>
     <string name="webdav_remove_mount_text">A kapcsolat beállításai elvesznek, de maguk a fájlok nem.</string>
-    <string name="webdav_notification_access">Hozzáférés a WebDAV fájlhoz</string>
-    <string name="webdav_notification_download">WebDAV fájl letöltése</string>
-    <string name="webdav_notification_upload">WebDAV fájl feltöltése</string>
     <string name="webdav_provider_root_title">WebDAV kötetek</string>
     <!--sync-->
   <string name="sync_error_permissions">DAVx⁵ engedélyek</string>
@@ -514,8 +509,6 @@
     <string name="debug_info_privacy_warning_description">A naplók és hibakeresési információk privát információkat tartalmazhatnak. Ezt vegye figyelembe, ha nyilvánosan megosztja.</string>
     <string name="debug_info_can_not_view_resource">Nem lehet megtekinteni az erőforrást</string>
     <string name="webdav_add_mount_mountpoint_displayname">Csatolási pont és megjelenítendő név</string>
-    <string name="webdav_add_mount_username_optional">Felhasználónév (nem kötelező)</string>
-    <string name="webdav_add_mount_password_optional">Jelszó (nem kötelező)</string>
     <string name="push_distributor_selection_required_title">Elosztási alkalmazás választása szükséges</string>
     <string name="push_distributor_selection_required_message">Az alapértelmezett UnifiedPush elosztó nem oldható fel. Koppintson a kiválasztásához.</string>
     <string name="widget_labeled_sync_label">Címkés szinkronizálási gomb</string>

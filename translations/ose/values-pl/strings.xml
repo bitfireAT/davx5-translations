@@ -442,17 +442,10 @@
     <string name="webdav_add_mount_url_invalid">Błędny URL</string>
     <string name="webdav_add_mount_mountpoint_displayname">Punkt montowania i wyświetlana nazwa</string>
     <string name="webdav_add_mount_authentication">Uwierzytelnianie</string>
-    <string name="webdav_add_mount_username">Nazwa użytkownika</string>
-    <string name="webdav_add_mount_password">Hasło</string>
-    <string name="webdav_add_mount_username_optional">Nazwa użytkownika (opcjonalnie)</string>
-    <string name="webdav_add_mount_password_optional">Hasło (opcjonalnie)</string>
     <string name="webdav_add_mount_add">Dodaj link</string>
     <string name="webdav_add_mount_no_support">Brak usługi WebDAV pod tym URL</string>
     <string name="webdav_remove_mount_title">Usuń punkt montowania</string>
     <string name="webdav_remove_mount_text">Szczegóły połączenia zostaną utracone, ale żadne pliki nie będą usunięte.</string>
-    <string name="webdav_notification_access">Uzyskiwanie dostępu do pliku WebDAV</string>
-    <string name="webdav_notification_download">Pobieranie pliku WebDAV</string>
-    <string name="webdav_notification_upload">Wgrywanie pliku WebDAV</string>
     <string name="webdav_provider_root_title">Punkt linkowania WebDAV</string>
     <!--sync-->
   <string name="sync_error_permissions">Uprawnienia DAVx⁵</string>

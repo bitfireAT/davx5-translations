@@ -373,15 +373,10 @@
     <string name="webdav_add_mount_url">URL WebDVA</string>
     <string name="webdav_add_mount_url_invalid">URL non valido</string>
     <string name="webdav_add_mount_authentication">Autenticazione</string>
-    <string name="webdav_add_mount_username">Nome utente</string>
-    <string name="webdav_add_mount_password">Password</string>
     <string name="webdav_add_mount_add">Aggiungi installazioni</string>
     <string name="webdav_add_mount_no_support">Nessun servizio WebDAV a questo URL</string>
     <string name="webdav_remove_mount_title">Rimuovi punto di mont</string>
     <string name="webdav_remove_mount_text">I dettagli della connessione saranno perduti, ma nessun file verrà cancellato.</string>
-    <string name="webdav_notification_access">File di accesso WebDAV</string>
-    <string name="webdav_notification_download">File di download WebDAV</string>
-    <string name="webdav_notification_upload">Caricare file WebDAV</string>
     <string name="webdav_provider_root_title">Installazione WebDAV</string>
     <!--sync-->
   <string name="sync_error_permissions">Autorizzazioni DAVx⁵</string>

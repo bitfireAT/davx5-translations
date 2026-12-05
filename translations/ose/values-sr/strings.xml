@@ -265,8 +265,6 @@
     <!--WebDAV accounts-->
   <string name="webdav_add_mount_display_name">Име за приказ</string>
     <string name="webdav_add_mount_authentication">Аутентификација</string>
-    <string name="webdav_add_mount_username">Корисничко име</string>
-    <string name="webdav_add_mount_password">Лозинка</string>
     <!--sync-->
   <string name="sync_error_permissions">ДАВдроид дозволе</string>
     <string name="sync_error_permissions_text">Потребне су додатне доволе</string>

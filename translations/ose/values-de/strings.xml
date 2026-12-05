@@ -436,17 +436,10 @@
     <string name="webdav_add_mount_url_invalid">Ungültige Adresse</string>
     <string name="webdav_add_mount_mountpoint_displayname">Einhängepunkt und Anzeigename</string>
     <string name="webdav_add_mount_authentication">Anmeldeinformationen</string>
-    <string name="webdav_add_mount_username">Anmeldename</string>
-    <string name="webdav_add_mount_password">Passwort</string>
-    <string name="webdav_add_mount_username_optional">Benutzername (optional)</string>
-    <string name="webdav_add_mount_password_optional">Passwort (optional)</string>
     <string name="webdav_add_mount_add">Einhängen</string>
     <string name="webdav_add_mount_no_support">Kein WebDAV-Dienst unter dieser Adresse</string>
     <string name="webdav_remove_mount_title">Einhängepunkt entfernen</string>
     <string name="webdav_remove_mount_text">Verbindungsdetails werden verloren gehen, es werden aber keine Dateien gelöscht.</string>
-    <string name="webdav_notification_access">WebDAV-Dateizugriff</string>
-    <string name="webdav_notification_download">WebDAV-Download</string>
-    <string name="webdav_notification_upload">WebDAV-Upload</string>
     <string name="webdav_provider_root_title">WebDAV-Zugang</string>
     <!--sync-->
   <string name="sync_error_permissions">DAVx⁵-Berechtigungen</string>

@@ -192,8 +192,6 @@
     <string name="exception_show_details">Pokaži podrobnosti</string>
     <!--WebDAV accounts-->
   <string name="webdav_add_mount_authentication">Avtentikacija</string>
-    <string name="webdav_add_mount_username">Uporabniško ime</string>
-    <string name="webdav_add_mount_password">Geslo</string>
     <!--sync-->
   <string name="sync_error_permissions">DAVx⁵ dovoljenja</string>
     <string name="sync_error_permissions_text">Dodatna dovoljenja so zahtevana</string>

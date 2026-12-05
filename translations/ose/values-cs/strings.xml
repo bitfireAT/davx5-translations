@@ -381,15 +381,10 @@
     <string name="webdav_add_mount_url">WebDAV URL</string>
     <string name="webdav_add_mount_url_invalid">Neplatná URL</string>
     <string name="webdav_add_mount_authentication">Ověření</string>
-    <string name="webdav_add_mount_username">Uživatelské jméno</string>
-    <string name="webdav_add_mount_password">Heslo</string>
     <string name="webdav_add_mount_add">Přidat připojení (mount)</string>
     <string name="webdav_add_mount_no_support">Na této URL se nenachází žádná WebDAV služba</string>
     <string name="webdav_remove_mount_title">Odebrat přípojný bod</string>
     <string name="webdav_remove_mount_text">Podrobnosti o spojení budou ztraceny, ale soubory nebudou smazány.</string>
-    <string name="webdav_notification_access">Přistupuje se k WebDAV souboru</string>
-    <string name="webdav_notification_download">Stahuje se WebDAV soubor</string>
-    <string name="webdav_notification_upload">Nahrává se WebDAV soubor</string>
     <string name="webdav_provider_root_title">WebDAV připojení</string>
     <!--sync-->
   <string name="sync_error_permissions">DAVx⁵ oprávnění</string>
@@ -451,7 +446,6 @@
     <string name="collection_datatype_contacts">kontakty</string>
     <string name="app_settings_push_use_push">Použít Push</string>
     <string name="login_password_optional">Heslo (nepovinné)</string>
-    <string name="webdav_add_mount_username_optional">Uživatelské jméno (nepovinné)</string>
     <string name="login_privacy_hint"><![CDATA[Všechna data budou přenášena pouze mezi vaším serverem a vaším zařízením. Aplikace %1$s je nebude odesílat nikam jinam. Viz <a href="%2$s">zásady ochrany osobních údajů</a>.]]></string>
     <string name="about_translations_contribute">Pomozte s překladem</string>
     <string name="login_user_name_optional">Uživatelské jméno (nepovinné)</string>
@@ -502,7 +496,6 @@
     <string name="settings_reauthorize_oauth_success">Autorizace byla úspěšná</string>
     <string name="app_settings_logging_on">Protokolování je aktivní. Protokoly si můžete zobrazit jako součást ladicích informací.</string>
     <string name="debug_info_http_405_description">Server nepovoluje požadovaný typ operace.</string>
-    <string name="webdav_add_mount_password_optional">Heslo (nepovinné)</string>
     <string name="keep_android_open"><![CDATA[Otevřenost systému Android je ohrožena. Zjistěte, jak můžete pomoci, na stránce <a href="%s">keepandroidopen.org</a>.]]></string>
     <string name="about_translations_over_transifex">Přes Transifex</string>
     <string name="collection_push_subscribed_at">Odběr vytvořen %1$s, vyprší %2$s</string>

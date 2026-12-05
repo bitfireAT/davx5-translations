@@ -176,8 +176,6 @@
     <string name="exception_show_details">Zobraziť detaily</string>
     <!--WebDAV accounts-->
   <string name="webdav_add_mount_authentication">Overenie</string>
-    <string name="webdav_add_mount_username">Meno používateľa</string>
-    <string name="webdav_add_mount_password">Heslo</string>
     <!--sync-->
   <string name="sync_error_permissions">Oprávnenia DAVx⁵</string>
     <string name="sync_error_permissions_text">Vyžadujú sa dodatočné oprávnenia</string>

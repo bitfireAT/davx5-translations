@@ -409,15 +409,10 @@
     <string name="webdav_add_mount_url">URL WebDAV</string>
     <string name="webdav_add_mount_url_invalid">URL inválido</string>
     <string name="webdav_add_mount_authentication">Autenticación</string>
-    <string name="webdav_add_mount_username">Nome de usuaria</string>
-    <string name="webdav_add_mount_password">Contrasinal</string>
     <string name="webdav_add_mount_add">Engadir montaxe</string>
     <string name="webdav_add_mount_no_support">Neste URL non hai ningún servizo WebDAV</string>
     <string name="webdav_remove_mount_title">Eliminar punto de montaxe</string>
     <string name="webdav_remove_mount_text">Perderanse os detalles da conexión, mais non se eliminarán ficheiros.</string>
-    <string name="webdav_notification_access">Accedendo ao ficheiro WebDAV</string>
-    <string name="webdav_notification_download">Descargando ficheiro WebDAV</string>
-    <string name="webdav_notification_upload">Subindo ficheiro WebDAV</string>
     <string name="webdav_provider_root_title">Montaxe WebDAV</string>
     <!--sync-->
   <string name="sync_error_permissions">Permisos DAVx⁵</string>
@@ -473,8 +468,6 @@
     <string name="debug_info_can_not_view_resource">Non se puido ver o recurso</string>
     <string name="webdav_add_mount_empty_more_info"><![CDATA[Le o manual para ver <a href="%1$s">como funciona a montaxe WebDAV</a>.]]></string>
     <string name="webdav_add_mount_mountpoint_displayname">Punto de montaxe e nome mostrado</string>
-    <string name="webdav_add_mount_username_optional">Identificador (optativo)</string>
-    <string name="webdav_add_mount_password_optional">Contrasinal (optativo)</string>
     <string name="widget_labeled_sync_label">Botón de sincr. etiquetado</string>
     <string name="widget_sync_description">Toca para realizar manualmente a sincronización.</string>
     <string name="widget_icon_sync_label">Icona do Botón de sincr.</string>

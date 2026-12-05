@@ -442,17 +442,10 @@
     <string name="webdav_add_mount_url_invalid">Некорректный URL</string>
     <string name="webdav_add_mount_mountpoint_displayname">Точка монтирования и отображаемое имя</string>
     <string name="webdav_add_mount_authentication">Аутентификация</string>
-    <string name="webdav_add_mount_username">Имя пользователя</string>
-    <string name="webdav_add_mount_password">Пароль</string>
-    <string name="webdav_add_mount_username_optional">Имя пользователя (необязательно)</string>
-    <string name="webdav_add_mount_password_optional">Пароль (необязательно)</string>
     <string name="webdav_add_mount_add">Добавить точку монтирования</string>
     <string name="webdav_add_mount_no_support">Служба WebDAV отсутствует на данном URL</string>
     <string name="webdav_remove_mount_title">Удалить точку монтирования</string>
     <string name="webdav_remove_mount_text">Информация о подключении будет потеряна, но никакие файлы не будут удалены.</string>
-    <string name="webdav_notification_access">Доступ к файлу WebDAV</string>
-    <string name="webdav_notification_download">Загрузка файла WebDAV</string>
-    <string name="webdav_notification_upload">Выгрузка файла WebDAV</string>
     <string name="webdav_provider_root_title">Точка монтирования WebDAV</string>
     <!--sync-->
   <string name="sync_error_permissions">Разрешения DAVx⁵</string>

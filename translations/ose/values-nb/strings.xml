@@ -157,8 +157,6 @@
     <string name="exception_show_details">Vis detaljer</string>
     <!--WebDAV accounts-->
   <string name="webdav_add_mount_authentication">Identitetsbekreftelse</string>
-    <string name="webdav_add_mount_username">Brukernavn</string>
-    <string name="webdav_add_mount_password">Passord</string>
     <!--sync-->
   <string name="sync_error_permissions">DAVx⁵-tilganger</string>
     <string name="sync_error_permissions_text">Ytterligere tilganger kreves</string>

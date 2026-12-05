@@ -370,9 +370,6 @@
     <string name="webdav_add_mount_no_support">D\'r draait gjin WebDAV-service op dizze URL</string>
     <string name="webdav_remove_mount_title">Keppeling weidwaan</string>
     <string name="webdav_remove_mount_text">Konneksjeinformaasje wurd weidien, mar bestânen wurde behâlden.</string>
-    <string name="webdav_notification_access">WebDAV-bestân oan it besjen</string>
-    <string name="webdav_notification_download">WebDAV-bestân oan it downloade</string>
-    <string name="webdav_notification_upload">WebDAV-bestân oan it uploade</string>
     <string name="webdav_provider_root_title">WebDAV-keppeling</string>
     <string name="sync_error_permissions">DAVx⁵-tastimmingen</string>
     <string name="sync_error_permissions_text">Mear tastimmingen fereaske</string>
@@ -481,10 +478,6 @@
     <string name="webdav_add_mount_url_invalid">Net jildiche URL</string>
     <string name="webdav_add_mount_mountpoint_displayname">Wêr te \'mounten\' en mei wat foar namme</string>
     <string name="webdav_add_mount_authentication">Autentikaasje</string>
-    <string name="webdav_add_mount_username">Brûkersnamme</string>
-    <string name="webdav_add_mount_password">Wachtwurd</string>
-    <string name="webdav_add_mount_username_optional">Brûkersnamme (opsjoneel)</string>
-    <string name="webdav_add_mount_password_optional">Wachtwurd (opsjoneel)</string>
     <string name="push_distributor_selection_required_title">In keuze út distributeurs foar de \'push\'-funksjonaliteit is ferplicht</string>
     <string name="push_distributor_selection_required_message">In standert UnifiedPush distributeur koe net keazen wurde. Selektearje ien.</string>
     <string name="permissions_local_network_title">Lokale netwurktagong</string>

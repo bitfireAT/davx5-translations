@@ -439,17 +439,10 @@
     <string name="webdav_add_mount_url_invalid">URL greșit</string>
     <string name="webdav_add_mount_mountpoint_displayname">Punctul de montare și numele de afișare</string>
     <string name="webdav_add_mount_authentication">Autentificare</string>
-    <string name="webdav_add_mount_username">Nume de utilizator</string>
-    <string name="webdav_add_mount_password">Parolă</string>
-    <string name="webdav_add_mount_username_optional">Nume de utilizator (opțional)</string>
-    <string name="webdav_add_mount_password_optional">Parolă (opțional)</string>
     <string name="webdav_add_mount_add">Adaugă montare</string>
     <string name="webdav_add_mount_no_support">Niciun serviciu WebDAV la această adresă URL</string>
     <string name="webdav_remove_mount_title">Elimină punctul de montare</string>
     <string name="webdav_remove_mount_text">Detaliile conexiunii se vor pierde, dar niciun fișier nu va fi șters.</string>
-    <string name="webdav_notification_access">Se accesează fișierul WebDAV</string>
-    <string name="webdav_notification_download">Se descarcă fișierul WebDAV</string>
-    <string name="webdav_notification_upload">Se actualizează fișierul WebDAV</string>
     <string name="webdav_provider_root_title">Montare WebDAV</string>
     <!--sync-->
   <string name="sync_error_permissions">Permisiuni DAVx⁵</string>

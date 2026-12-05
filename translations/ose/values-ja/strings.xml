@@ -431,17 +431,10 @@
     <string name="webdav_add_mount_url_invalid">無効な URL</string>
     <string name="webdav_add_mount_mountpoint_displayname">マウントポイントと表示名</string>
     <string name="webdav_add_mount_authentication">認証</string>
-    <string name="webdav_add_mount_username">ユーザー名</string>
-    <string name="webdav_add_mount_password">パスワード</string>
-    <string name="webdav_add_mount_username_optional">ユーザー名 (オプション)</string>
-    <string name="webdav_add_mount_password_optional">パスワード (オプション)</string>
     <string name="webdav_add_mount_add">マウントを追加</string>
     <string name="webdav_add_mount_no_support">この URL では WebDAV サービスがありません</string>
     <string name="webdav_remove_mount_title">マウントポイントを削除</string>
     <string name="webdav_remove_mount_text">接続の詳細が失われました。ファイルは削除されていません。</string>
-    <string name="webdav_notification_access">WebDAV ファイルにアクセスしています</string>
-    <string name="webdav_notification_download">WebDAV ファイルをダウンロードしています</string>
-    <string name="webdav_notification_upload">WebDAV ファイルをアップロードしています</string>
     <string name="webdav_provider_root_title">WebDAV マウント</string>
     <!--sync-->
   <string name="sync_error_permissions">DAVx⁵ の権限</string>

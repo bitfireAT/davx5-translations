@@ -297,15 +297,10 @@
     <string name="webdav_add_mount_url">URL WebDAV</string>
     <string name="webdav_add_mount_url_invalid">URL không hợp lệ</string>
     <string name="webdav_add_mount_authentication">Xác thực</string>
-    <string name="webdav_add_mount_username">Tên người dùng</string>
-    <string name="webdav_add_mount_password">Mật khẩu</string>
     <string name="webdav_add_mount_add">Thêm nơi gắn</string>
     <string name="webdav_add_mount_no_support">Không có dịch vụ WebDAV tại URL này</string>
     <string name="webdav_remove_mount_title">Xóa điểm gắn</string>
     <string name="webdav_remove_mount_text">Chi tiết kết nối sẽ bị mất, nhưng các tệp sẽ không bị xóa.</string>
-    <string name="webdav_notification_access">Đang truy cập tệp WebDAV</string>
-    <string name="webdav_notification_download">Đang tải xuống tệp WebDAV</string>
-    <string name="webdav_notification_upload">Đang tải lên tệp WebDAV</string>
     <string name="webdav_provider_root_title">Nơi gắn WebDAV</string>
     <!--sync-->
   <string name="sync_error_permissions">Quyền của DAVx⁵</string>

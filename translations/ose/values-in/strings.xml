@@ -398,17 +398,10 @@
     <string name="webdav_add_mount_url_invalid">URL tidak valid</string>
     <string name="webdav_add_mount_mountpoint_displayname">Titik mount dan nama tampilan</string>
     <string name="webdav_add_mount_authentication">Autentikasi</string>
-    <string name="webdav_add_mount_username">Nama pengguna</string>
-    <string name="webdav_add_mount_password">Kata sandi</string>
-    <string name="webdav_add_mount_username_optional">Nama pengguna (opsional)</string>
-    <string name="webdav_add_mount_password_optional">Kata sandi (opsional)</string>
     <string name="webdav_add_mount_add">Tambahkan mount</string>
     <string name="webdav_add_mount_no_support">Tidak ada layanan WebDAV di URL ini</string>
     <string name="webdav_remove_mount_title">Hapus titik mount</string>
     <string name="webdav_remove_mount_text">Detail koneksi akan hilang, tetapi tidak ada file yang akan dihapus.</string>
-    <string name="webdav_notification_access">Mengakses file WebDAV</string>
-    <string name="webdav_notification_download">Mengunduh file WebDAV</string>
-    <string name="webdav_notification_upload">Mengunggah file WebDAV</string>
     <string name="webdav_provider_root_title">Mount WebDAV</string>
     <string name="sync_error_permissions">Izin DAVx⁵</string>
     <string name="sync_error_permissions_text">Izin tambahan diperlukan</string>

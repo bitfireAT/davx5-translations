@@ -436,17 +436,10 @@
     <string name="webdav_add_mount_url_invalid">Ongeldige URL</string>
     <string name="webdav_add_mount_mountpoint_displayname">Koppelpunt en weergavenaam</string>
     <string name="webdav_add_mount_authentication">Authenticatie</string>
-    <string name="webdav_add_mount_username">Gebruikersnaam</string>
-    <string name="webdav_add_mount_password">Wachtwoord</string>
-    <string name="webdav_add_mount_username_optional">Gebruikersnaam (optioneel)</string>
-    <string name="webdav_add_mount_password_optional">Wachtwoord (optioneel)</string>
     <string name="webdav_add_mount_add">Koppeling toevoegen</string>
     <string name="webdav_add_mount_no_support">Geen WebDAV-service op deze URL</string>
     <string name="webdav_remove_mount_title">Verwijder het koppelpunt</string>
     <string name="webdav_remove_mount_text">Verbindingsgegevens gaan verloren, maar er worden geen bestanden gewist.</string>
-    <string name="webdav_notification_access">WebDAV-bestand openen</string>
-    <string name="webdav_notification_download">WebDAV-bestand downloaden</string>
-    <string name="webdav_notification_upload">WebDAV-bestand uploaden</string>
     <string name="webdav_provider_root_title">WebDAV-koppeling</string>
     <!--sync-->
   <string name="sync_error_permissions">DAVx⁵ rechten</string>

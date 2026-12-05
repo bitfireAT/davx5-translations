@@ -302,12 +302,7 @@
     <string name="webdav_add_mount_display_name">نام نمایشی</string>
     <string name="webdav_add_mount_url_invalid">URL نامعتبر</string>
     <string name="webdav_add_mount_authentication">احراز هویت</string>
-    <string name="webdav_add_mount_username">نام کاربری</string>
-    <string name="webdav_add_mount_password">گذرواژه</string>
     <string name="webdav_remove_mount_text">اتصال قطع میگردد، اما هیچ فایلی حذف نخواهد شد.</string>
-    <string name="webdav_notification_access">دسترسی به فایل WebDAB</string>
-    <string name="webdav_notification_download">بارگیری فایل WebDAV</string>
-    <string name="webdav_notification_upload">بارگذاری فایل WebDAV</string>
     <!--sync-->
   <string name="sync_error_permissions">مجوزهای همگام‌ساز DAVx⁵</string>
     <string name="sync_error_permissions_text">مجوزهای اضافی لازم است</string>

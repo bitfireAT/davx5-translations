@@ -439,17 +439,10 @@
     <string name="webdav_add_mount_url_invalid">URL no vàlid</string>
     <string name="webdav_add_mount_mountpoint_displayname">Punt de muntatge i nom de visualització</string>
     <string name="webdav_add_mount_authentication">Autentificació</string>
-    <string name="webdav_add_mount_username">Nom d\'usuari/ària</string>
-    <string name="webdav_add_mount_password">Contrasenya</string>
-    <string name="webdav_add_mount_username_optional">Nom d\'usuari (opcional)</string>
-    <string name="webdav_add_mount_password_optional">Contrasenya (opcional)</string>
     <string name="webdav_add_mount_add">Afegeix un muntatge</string>
     <string name="webdav_add_mount_no_support">No hi ha cap servei WebDAV en aquest URL</string>
     <string name="webdav_remove_mount_title">Elimina el punt de muntatge</string>
     <string name="webdav_remove_mount_text">Es perdran els detalls de la connexió, però no se suprimiran els fitxers.</string>
-    <string name="webdav_notification_access">S\'està accedint al fitxer WebDAV</string>
-    <string name="webdav_notification_download">S\'està baixant el fitxer WebDAV</string>
-    <string name="webdav_notification_upload">S\'està pujant el fitxer WebDAV</string>
     <string name="webdav_provider_root_title">Muntatge WebDAV</string>
     <!--sync-->
   <string name="sync_error_permissions">Permisos del DAVx⁵</string>

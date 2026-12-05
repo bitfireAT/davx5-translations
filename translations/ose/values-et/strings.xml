@@ -436,17 +436,10 @@
     <string name="webdav_add_mount_url_invalid">Vigane võrguaadress</string>
     <string name="webdav_add_mount_mountpoint_displayname">Haakepunkt ja kuvatav nimi</string>
     <string name="webdav_add_mount_authentication">Autentimine</string>
-    <string name="webdav_add_mount_username">Kasutajanimi</string>
-    <string name="webdav_add_mount_password">Salasõna</string>
-    <string name="webdav_add_mount_username_optional">Kasutajanimi (kui on vaja)</string>
-    <string name="webdav_add_mount_password_optional">Salasõna (kui on vaja)</string>
     <string name="webdav_add_mount_add">Lisa haakepunkt</string>
     <string name="webdav_add_mount_no_support">Sellel võrguaadressil ei leidu WebDAVi teenust</string>
     <string name="webdav_remove_mount_title">Eemalda haakepunkt</string>
     <string name="webdav_remove_mount_text">Ühenduse andmed lähevad kaotsi, aga ühtegi faili ei kustutata.</string>
-    <string name="webdav_notification_access">Ligipääs WebDAVi failile</string>
-    <string name="webdav_notification_download">Laadime WebDAVi faili alla</string>
-    <string name="webdav_notification_upload">Laadime WebDAVi faili üles</string>
     <string name="webdav_provider_root_title">WebDAVi haakepunkt</string>
     <!--sync-->
   <string name="sync_error_permissions">DAVx⁵ õigused</string>

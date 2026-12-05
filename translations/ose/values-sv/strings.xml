@@ -436,17 +436,10 @@
     <string name="webdav_add_mount_url_invalid">Felaktig URL</string>
     <string name="webdav_add_mount_mountpoint_displayname">Monteringspunkt och visningsnamn</string>
     <string name="webdav_add_mount_authentication">Autentisering</string>
-    <string name="webdav_add_mount_username">Användarnamn</string>
-    <string name="webdav_add_mount_password">Lösenord</string>
-    <string name="webdav_add_mount_username_optional">Användarnamn (valfritt)</string>
-    <string name="webdav_add_mount_password_optional">Lösenord (valfritt)</string>
     <string name="webdav_add_mount_add">Lägg till fäste</string>
     <string name="webdav_add_mount_no_support">Ingen WebDAV-tjänst på denna URL</string>
     <string name="webdav_remove_mount_title">Ta bort monteringspunkt</string>
     <string name="webdav_remove_mount_text">Anslutningsdetealjer kommer att gå förlorade men inga filer tas bort.</string>
-    <string name="webdav_notification_access">Åtkomst till WebDAV-fil</string>
-    <string name="webdav_notification_download">Laddar ner WebDAV-fil</string>
-    <string name="webdav_notification_upload">Laddar upp WebDAV-fil</string>
     <string name="webdav_provider_root_title">WebDAV-fäste</string>
     <!--sync-->
   <string name="sync_error_permissions">DAVx⁵-behörigheter</string>
