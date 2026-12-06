@@ -412,7 +412,7 @@
     <string name="notification_channel_user_interaction_desc">Interacción de usuario requerida. Un problema debe ser solucionado manualmente.</string>
     <string name="intro_tasks_tasks_org_info"><![CDATA[Algunas características <a href="https://www.davx5.com/faq/tasks/advanced-task-features">no tienen soporte</a>.]]></string>
     <string name="notification_channel_user_interaction">Interacción de usuario</string>
-    <string name="intro_backups_title">Recordatorio de respaldos</string>
+    <string name="intro_backups_title">Recordatorio de copia de seguridad</string>
     <string name="intro_backups_important">Es importante respaldar tus datos (incluidos calendarios y contactos) a menudo para prevenir posibles pérdidas de datos.</string>
     <string name="intro_backups_something_wrong">En cualquier momento puede fallar algo, tanto en el servidor, como en %s, o en otras aplicaciones, que puede borrar accidentalmente todas las entradas de calendario. (Los borrados se sincronizarían entonces con el servidor)</string>
     <string name="intro_backups_accept">Ya tengo un método de respaldo o no necesito ninguno.</string>
