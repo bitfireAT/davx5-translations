@@ -22,7 +22,7 @@
     <string name="notification_channel_sync_errors">Errores de sincronización</string>
     <string name="notification_channel_sync_errors_desc">Errores importantes que detienen la sincronización como respuestas inesperadas del servidor</string>
     <string name="notification_channel_sync_warnings">Advertencias de sincronización</string>
-    <string name="notification_channel_sync_warnings_desc">Problemas de sincronización no-fatales como ciertos archivos inválidos</string>
+    <string name="notification_channel_sync_warnings_desc">Problemas de sincronización no fatales como ciertos archivos inválidos</string>
     <string name="notification_channel_sync_io_errors">Errores de Red y E/S</string>
     <string name="notification_channel_sync_io_errors_desc">Timeouts, problemas de conección, etc. (muchas veces temporal)</string>
     <!--IntroActivity-->
