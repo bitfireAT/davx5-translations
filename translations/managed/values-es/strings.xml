@@ -65,7 +65,7 @@
     <string name="restriction_event_colors">Colores de Evento</string>
     <string name="restriction_event_colors_description">Si se debería habilitar el soporte para colores de evento individuales (puede romper aplicaciones de calendario no compatibles)</string>
     <string name="restriction_default_alarm">Recordatorio por defecto</string>
-    <string name="restriction_default_alarm_description">Establece un recordatorio por defecto de una cantidad de minutos antes del inicio de cada evento que no tenga ningún recordatorio. null o -1 no configura ningun recordatorio por defecto. Los usuarios siempre pueden modificar este valor</string>
+    <string name="restriction_default_alarm_description">Establece un recordatorio predeterminado este número de minutos antes del inicio de cada evento sin recordatorio. «null» o «-1» significa que no hay recordatorio predeterminado. Los usuarios siempre pueden cambiar este valor.</string>
     <string name="restriction_show_only_personal">Muestra sólo colecciones personales</string>
     <string name="restriction_show_only_personal_description">Si sólo se muestran colecciones de la lista de casa. null o -1 indica que los usuarios pueden escoger por ellos mismos.</string>
     <!-- notifications -->
@@ -99,7 +99,7 @@
     <string name="login_managed_config_waiting">Esperando a la configuración administrada …</string>
     <string name="login_managed_config_it_department">No sabes qué hacer? Contacta con tu departamento de IT.</string>
     <string name="login_managed_config_please_log_in">Por favor, inicia la sesión</string>
-    <string name="login_managed_config_select_certificate_info">Escoge un certificado de cliente que se usará para la autenticación</string>
+    <string name="login_managed_config_select_certificate_info">Escoge un certificado de cliente que se usará para la autenticación.</string>
     <string name="login_managed_config_certificate_selected">El certificado de cliente %s se usará para la autenticación.</string>
     <string name="login_managed_config_invalid_base_url">URL base inválida para la configuración administrada</string>
     <string name="managed_config_title">Configuración administrada</string>
@@ -116,4 +116,9 @@
     <string name="managed_config_network_reset_url">Vacía la URL</string>
     <string name="managed_config_network_empty_configuration">Configuración vacía</string>
     <string name="managed_config_network_config_url_saved">URL de configuración guardada</string>
+    <string name="restriction_login_type">Tipo de inicio de sesión</string>
+    <string name="restriction_login_type_description">Tipo de inicio de sesión que se utilizará</string>
+    <string name="login_managed_config_not_private"><![CDATA[Esta aplicación está <a href="%1$s">destinada a organizaciones</a> y no a usuarios particulares. Puedes <a href="%2$s">obtener una licencia de prueba gratuita</a>.]]></string>
+    <string name="managed_config_network_no_config">Esta aplicación se gestiona a través de la red, pero aún no se ha establecido ninguna URL de configuración.</string>
+    <string name="managed_config_network_config_url_cleared">URL de configuración borrada</string>
 </resources>
