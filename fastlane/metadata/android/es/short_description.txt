@@ -1,1 +1,1 @@
-Cliente y Sincronización de CalDAV/CardDAV
+Cliente y sincronización de CalDAV/CardDAV

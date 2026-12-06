@@ -1,5 +1,5 @@
-DAVx⁵ es una aplicación de administración y sincronización CalDAV/CardDAV para Android que se integra nativamente con la aplicación de calendario/contactos de Android.
+DAVx⁵ es una aplicación de administración y sincronización CalDAV/CardDAV para Android que se integra de forma nativa con las aplicaciones de calendario/contactos de Android.
 
-Úselo con su servidor o con un anfitrión de confianza para mantener sus contactos, eventos y areas bajo su control.
+Úsalo con tu servidor o con un proveedor de confianza para mantener tus contactos, eventos y tareas bajo tu control.
 
-Para más información y una lista de servicios/servidores probados, revise el sitio web.
+Para más información y una lista de servicios/servidores probados, revisa el sitio web.
