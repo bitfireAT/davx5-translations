@@ -22,14 +22,14 @@
     <string name="notification_channel_sync_errors">Errores de sincronización</string>
     <string name="notification_channel_sync_errors_desc">Errores importantes que detienen la sincronización como respuestas inesperadas del servidor</string>
     <string name="notification_channel_sync_warnings">Advertencias de sincronización</string>
-    <string name="notification_channel_sync_warnings_desc">Problemas de sincronización no fatales como ciertos archivos inválidos</string>
+    <string name="notification_channel_sync_warnings_desc">Problemas de sincronización no críticos como ciertos archivos no válidos</string>
     <string name="notification_channel_sync_io_errors">Errores de Red y E/S</string>
-    <string name="notification_channel_sync_io_errors_desc">Timeouts, problemas de conección, etc. (muchas veces temporales)</string>
+    <string name="notification_channel_sync_io_errors_desc">Tiempos de espera agotados, problemas de conexión, etc. (a menudo temporales)</string>
     <!--IntroActivity-->
   <string name="intro_slogan1">Sus datos. Su elección.</string>
     <string name="intro_slogan2">Toma el control.</string>
     <string name="intro_battery_title">Sincronización a intervalos regulares</string>
-    <string name="intro_battery_text">Para sincronizar a intervalos regulares, se tiene que permitir a %s ejecutarse como tarea de fondo. En caso contrario, Android podría pausar la sincronización en cualquier momento.</string>
+    <string name="intro_battery_text">Para sincronizar a intervalos regulares, se debe permitir que %s se ejecute en segundo plano. De lo contrario, Android podría pausar la sincronización en cualquier momento.</string>
     <string name="intro_battery_dont_show">No necesito la sincronización a intervalos regulares.*</string>
     <string name="intro_leave_unchecked">* Déjelo desmarcado para que se le recuerde más tarde. Se puede restablecer en los ajustes de la aplicación / %s.</string>
     <string name="intro_more_info">Información adicional</string>
@@ -410,10 +410,10 @@
 <string name="account_prefs_use_app">No cambies la cuenta aquí! Administra las cuentas directamente desde la app.</string>
     <string name="dismiss_forever">Descartar por siempre</string>
     <string name="notification_channel_user_interaction_desc">Interacción de usuario requerida. Un problema debe ser solucionado manualmente.</string>
-    <string name="intro_tasks_tasks_org_info"><![CDATA[Algunas características <a href="https://www.davx5.com/faq/tasks/advanced-task-features">no tienen soporte</a>.]]></string>
+    <string name="intro_tasks_tasks_org_info"><![CDATA[Algunas funciones <a href="https://www.davx5.com/faq/tasks/advanced-task-features">no son compatibles</a>.]]></string>
     <string name="notification_channel_user_interaction">Interacción de usuario</string>
-    <string name="intro_backups_title">Recordatorio de copia de seguridad</string>
-    <string name="intro_backups_important">Es importante respaldar tus datos (incluidos calendarios y contactos) a menudo para prevenir posibles pérdidas de datos.</string>
+    <string name="intro_backups_title">Recordatorio de copias de seguridad</string>
+    <string name="intro_backups_important">Es importante hacer copias de seguridad de tus datos (incluidos contactos y calendarios) con regularidad para evitar posibles pérdidas de datos.</string>
     <string name="intro_backups_something_wrong">En cualquier momento puede fallar algo, tanto en el servidor, como en %s, o en otras aplicaciones, que puede borrar accidentalmente todas las entradas de calendario. (Los borrados se sincronizarían entonces con el servidor)</string>
     <string name="intro_backups_accept">Ya tengo un método de respaldo o no necesito ninguno.</string>
     <plurals name="intro_open_source_dont_show_months">
@@ -475,7 +475,9 @@
     <string name="accounts_check_summary">Muestra el estado de las cuentas Android</string>
     <string name="accounts_check_problems">Algunas cuentas de Android enlazan a la app cuentas inexistentes.</string>
     <plurals name="accounts_check_problems_count">
-        <item quantity="one">%d cuenta Android enlaza a una cuenta de aplicación inexistente.</item>
+        <item quantity="one">%d cuenta de Android enlaza a una cuenta de la aplicación que no existe.</item>
+        <item quantity="many">%d cuentas de Android enlazan a cuentas de la aplicación que no existen.</item>
+        <item quantity="other">%d cuentas de Android enlazan a cuentas de la aplicación que no existen.</item>
     </plurals>
     <string name="accounts_check_android_account_name_taken">Ya existe una cuenta Android con este nombre.</string>
     <string name="accounts_check_show">Mostrar</string>
@@ -497,4 +499,85 @@
     <string name="collection_disable_sync_warning">Desactivar la sincronización borrará datos locales de esta colección (%s) en este dispositivo. Los datos en el servidor no se ven afectados.</string>
     <string name="collection_disable_sync_confirm">Desactivar</string>
     <string name="collection_synced_items_title">Recuento de ítem local</string>
+    <string name="permissions_contacts_manage_toast">Selecciona %1$s y activa el acceso</string>
+    <string name="accounts_check_explanation"><![CDATA[%1$s usa cuentas de Android para poner tus contactos, calendarios y tareas a disposición de otras aplicaciones. En cuanto se sincroniza una cuenta de la aplicación, %1$s crea una cuenta de Android vinculada a ella. Las cuentas creadas con versiones anteriores de %1$s son cuentas heredadas que solo consisten en una cuenta de Android. <a href="%2$s">El manual</a> explica cada estado y cómo exportar tus datos.]]></string>
+    <string name="accounts_check_legacy_account">(cuenta heredada)</string>
+    <string name="accounts_check_delete_text"><![CDATA[Los datos locales de la cuenta de Android %1$s (por ejemplo, calendarios y listas de tareas) se eliminarán de este dispositivo. Asegúrate de tener una <a href="%2$s">copia de seguridad</a> de los datos que aún necesites.]]></string>
+    <string name="login_fastmail">Fastmail</string>
+    <string name="login_invalid_use_case">Caso de uso no válido</string>
+    <string name="login_invalid_use_case_info"><![CDATA[Esta variante (%s) de la aplicación solo se puede usar con servicios seleccionados.]]></string>
+    <string name="login_download_regular_davx5"><![CDATA[En su lugar, usa <a href="%s">DAVx⁵</a>, que puede usarse con todos los servicios.]]></string>
+    <string name="settings_app_password_hint"><![CDATA[Quizás prefieras usar una <a href="%1$s">contraseña de aplicación</a>.]]></string>
+    <string name="collection_datatype_contacts_count">%1$d contactos</string>
+    <string name="collection_datatype_events_count">%1$d eventos</string>
+    <string name="collection_datatype_tasks_count">%1$d tareas</string>
+    <plurals name="collection_disable_sync_unsynced_changes">
+        <item quantity="one">Además, ¡%d cambio local aún no se ha subido y se perderá!</item>
+        <item quantity="many">Además, ¡%d cambios locales aún no se han subido y se perderán!</item>
+        <item quantity="other">Además, ¡%d cambios locales aún no se han subido y se perderán!</item>
+    </plurals>
+    <string name="collection_read_only_by_setting">Solo lectura (por directiva)</string>
+    <plurals name="collection_synced_items_total">
+        <item quantity="zero">No items in %2$s</item>
+        <item quantity="one">%1$d elemento en %2$s</item>
+        <item quantity="many">%1$d elementos en %2$s</item>
+        <item quantity="other">%1$d elementos en %2$s</item>
+    </plurals>
+    <plurals name="collection_synced_items_modified">
+        <!-- Note: Mirror box drawing for RTL -->
+        <item quantity="one">├ %d modificación sin sincronizar</item>
+        <item quantity="many">├ %d modificaciones sin sincronizar</item>
+        <item quantity="other">├ %d modificaciones sin sincronizar</item>
+    </plurals>
+    <plurals name="collection_synced_items_deleted">
+        <!-- Note: Mirror box drawing for RTL -->
+        <item quantity="one">└ %d eliminación sin sincronizar</item>
+        <item quantity="many">└ %d eliminaciones sin sincronizar</item>
+        <item quantity="other">└ %d eliminaciones sin sincronizar</item>
+    </plurals>
+    <plurals name="collection_synced_items_past_event_time_limit">
+        <item quantity="one">Los elementos con más de %d día de antigüedad no se sincronizan (consulta los ajustes de la cuenta).</item>
+        <item quantity="many">Los elementos con más de %d días de antigüedad no se sincronizan (consulta los ajustes de la cuenta).</item>
+        <item quantity="other">Los elementos con más de %d días de antigüedad no se sincronizan (consulta los ajustes de la cuenta).</item>
+    </plurals>
+    <string name="collection_push_subscribed_at">Suscrito el %1$s, caduca el %2$s</string>
+    <string name="debug_info_http_403_description">El servidor ha denegado la solicitud.</string>
+    <string name="debug_info_http_404_description">El recurso solicitado no existe (o ya no existe).</string>
+    <string name="debug_info_http_405_description">El servidor no permite el tipo de operación solicitado.</string>
+    <string name="debug_info_http_5xx_description">Se ha producido un problema en el servidor.</string>
+    <string name="debug_info_http_5xx_contact_support"><![CDATA[<b>Contacta con el equipo de soporte de <tt>%1$s</tt></b> (no con %2$s).]]></string>
+    <string name="debug_info_http_5xx_contact_support_no_domain"><![CDATA[<b>Contacta con el equipo de soporte de tu proveedor</b> (no con %1$s).]]></string>
+    <string name="debug_info_unexpected_error">Se ha producido un error inesperado. Consulta la información de depuración para ver los detalles.</string>
+    <string name="debug_info_view_local_resource">Ver</string>
+    <string name="debug_info_view_remote_resource">Ver</string>
+    <string name="debug_info_privacy_warning_title">Aviso de privacidad</string>
+    <string name="debug_info_privacy_warning_description">Los registros y la información de depuración pueden contener información privada. Tenlo en cuenta al compartirlos públicamente.</string>
+    <string name="debug_info_can_not_view_resource">No se puede ver el recurso</string>
+    <string name="debug_info_can_not_download_resource">No se puede descargar el recurso</string>
+    <string name="debug_info_find_help">Buscar ayuda en línea</string>
+    <string name="debug_info_find_help_faq">Encuentra respuestas a &lt;b&gt;preguntas frecuentes&lt;/b&gt;</string>
+    <string name="debug_info_find_help_faq_action">Ver preguntas frecuentes en el sitio web</string>
+    <string name="debug_info_find_help_discussions">&lt;b&gt;Pide ayuda&lt;/b&gt; en GitHub</string>
+    <string name="debug_info_find_help_discussions_action">Abrir debates</string>
+    <string name="debug_info_find_help_issues">Consulta las &lt;b&gt;incidencias abiertas&lt;/b&gt; en GitHub</string>
+    <string name="debug_info_find_help_issues_action">Ver incidencias actuales</string>
+    <string name="debug_info_find_help_manual">Encuentra &lt;b&gt;información técnica&lt;/b&gt;</string>
+    <string name="debug_info_find_help_manual_action">Abrir manual</string>
+    <string name="webdav_mounts_browse_files">Explorar archivos</string>
+    <string name="webdav_add_mount_empty_more_info"><![CDATA[Consulta en el manual <a href="%1$s">cómo funcionan los montajes WebDAV</a>.]]></string>
+    <string name="webdav_add_mount_mountpoint_displayname">Punto de montaje y nombre visible</string>
+    <string name="sync_error_authentication_failed_title">Error de autenticación</string>
+    <string name="sync_error_authentication_failed_update">El servidor ha rechazado tus credenciales de inicio de sesión. Toca para actualizarlas.</string>
+    <string name="sync_error_authentication_failed_contact_admin">El servidor ha rechazado tus credenciales de inicio de sesión. Están bloqueadas en la aplicación, así que contacta con tu administrador.</string>
+    <string name="sync_error_account_unavailable">No se ha podido preparar la cuenta para la sincronización</string>
+    <string name="sync_notification_pending_push_title">Sincronización pendiente</string>
+    <string name="sync_notification_pending_push_message">Los datos remotos han cambiado</string>
+    <string name="push_distributor_selection_required_title">Selección de distribuidor necesaria</string>
+    <string name="push_distributor_selection_required_message">No se ha podido determinar un distribuidor predeterminado de UnifiedPush. Toca para seleccionar uno.</string>
+    <string name="widget_labeled_sync_label">Botón de sincronización con etiqueta</string>
+    <string name="widget_icon_sync_label">Botón de sincronización con icono</string>
+    <string name="widget_sync_description">Toca para ejecutar la sincronización manualmente.</string>
+    <string name="new_account_system_setting_name">Nuevo sistema de cuentas</string>
+    <string name="new_account_system_setting_summary_on">Las cuentas nuevas se crean en la base de datos (experimental)</string>
+    <string name="new_account_system_setting_summary_off">Las cuentas nuevas se crean como cuentas de Android (heredado)</string>
 </resources>
