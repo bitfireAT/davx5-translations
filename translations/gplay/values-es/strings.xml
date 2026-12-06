@@ -19,4 +19,23 @@
     <string name="button_buy_badge_free">GRATIS</string>
     <string name="button_buy_badge_bought">Gracias!</string>
     <string name="earn_badges">Obtén medallas para darnos soporte!</string>
+    <string name="nav_feedback_inapp_didnt_appear">¿No apareció la reseña en la aplicación?</string>
+    <string name="nav_feedback_google_play">Enviar en Google Play</string>
+    <string name="nav_feedback_scroll_to_reviews">Desplázate hasta la sección de reseñas para enviar tus comentarios</string>
+    <string name="about_flavor_info">Esta versión solo está autorizada para su distribución a través de Google Play.</string>
+    <string name="billing_unavailable">API de facturación no disponible</string>
+    <string name="purchase_acknowledgement_failed">No se pudo confirmar la compra</string>
+    <string name="purchase_acknowledgement_successful">¡Gracias por el apoyo!</string>
+    <string name="purchase_failed">Error en la compra</string>
+    <string name="network_problems">Problemas de red, inténtalo de nuevo más tarde.</string>
+    <string name="badge_consumption_action">Toca para consumir</string>
+    <string name="badge_consumption_message">Al consumirla, esta insignia se eliminará de tu biblioteca con una animación genial. Esto te permitirá volver a comprarla y seguir apoyándonos.</string>
+    <string name="badge_consumption_warning">Esta acción no se puede deshacer y te permitirá volver a obtener la insignia.</string>
+    <string name="badge_consumption_content_description">Insignia obtenida. Toca para consumir</string>
+    <string name="badge_consumption_success_zero">Has consumido todas las %1$s.</string>
+    <plurals name="badge_consumption_success_multiple">
+        <item quantity="one">Has consumido una %1$s. Queda %2$d insignia.</item>
+        <item quantity="many">Has consumido una %1$s. Quedan %2$d insignias.</item>
+        <item quantity="other">Has consumido una %1$s. Quedan %2$d insignias.</item>
+    </plurals>
 </resources>
