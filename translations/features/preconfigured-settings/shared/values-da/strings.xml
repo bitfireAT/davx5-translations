@@ -1,3 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="preconfigured_settings_login_type_preconfigured">Log ind med QR-kode eller forbindelsesprofil</string>
+    <string name="preconfigured_settings_profile_url">Konfigurations-URL</string>
+    <string name="preconfigured_settings_profile_url_help">Din serverudbyder bør give dig en URL til forhåndskonfiguration.</string>
+    <string name="preconfigured_settings_scan_qr">Scan QR-kode</string>
+    <string name="preconfigured_settings_error_no_uri">QR-koden indeholder ikke en gyldig URL</string>
+    <string name="preconfigured_settings_error_no_config_url">URL\'en i QR-koden er ikke en gyldig konfigurations-URL</string>
+    <string name="preconfigured_settings_error_invalid_schema">URL\'en i QR-koden har et ukendt skema</string>
 </resources>
