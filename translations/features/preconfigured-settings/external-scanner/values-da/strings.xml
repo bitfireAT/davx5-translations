@@ -1,3 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="preconfigured_settings_external_scanner_error_no_app_found">Der blev ikke fundet en kompatibel QR-kodescanner, der kan startes. Prøv selv at starte en app, der kan scanne QR-koder.</string>
 </resources>
