@@ -568,4 +568,5 @@
     </plurals>
     <string name="accounts_check_android_account_name_taken">Sellise nimega Androidi kasutajakonto on juba olemas.</string>
     <string name="accounts_check_show">Näita</string>
+    <string name="accounts_check_migrate_button">Koli ümber</string>
 </resources>
