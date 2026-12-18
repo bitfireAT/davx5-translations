@@ -585,4 +585,5 @@
     <string name="accounts_check_show">Показать</string>
     <string name="accounts_check_action">Проверить аккаунты Android</string>
     <string name="activity_not_found">Приложение для выполнения этого действия не найдено</string>
+    <string name="accounts_check_migrate_button">Миграция</string>
 </resources>
