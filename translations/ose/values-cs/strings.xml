@@ -586,4 +586,5 @@
     </plurals>
     <string name="accounts_check_android_account_name_taken">Účet systému Android s tímto jménem již existuje.</string>
     <string name="accounts_check_show">Zobrazit</string>
+    <string name="accounts_check_migrate_button">Migrovat</string>
 </resources>
