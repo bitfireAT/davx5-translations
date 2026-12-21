@@ -586,4 +586,6 @@
     <string name="accounts_check_action">Проверить аккаунты Android</string>
     <string name="activity_not_found">Приложение для выполнения этого действия не найдено</string>
     <string name="accounts_check_migrate_button">Миграция</string>
+    <string name="notification_migration_failed_message">При переносе настроек из версии %1$d в версию %2$d возникла проблема. Нажмите, чтобы узнать больше или отправить журналы.</string>
+    <string name="notification_migration_failed_title">Ошибка при миграции базы данных</string>
 </resources>
