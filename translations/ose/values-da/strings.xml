@@ -569,4 +569,6 @@
     <string name="accounts_check_show">Vis</string>
     <string name="activity_not_found">Der blev ikke fundet nogen app, der kan udføre handlingen</string>
     <string name="accounts_check_migrate_button">Migrer</string>
+    <string name="notification_migration_failed_title">Databasemigrationen mislykkedes</string>
+    <string name="notification_migration_failed_message">Der opstod et problem under migrationen af indstillingerne fra version %1$d til %2$d. Tryk for at få flere oplysninger eller dele logfilerne.</string>
 </resources>
