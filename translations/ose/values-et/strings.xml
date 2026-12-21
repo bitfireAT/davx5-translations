@@ -569,4 +569,6 @@
     <string name="accounts_check_android_account_name_taken">Sellise nimega Androidi kasutajakonto on juba olemas.</string>
     <string name="accounts_check_show">Näita</string>
     <string name="accounts_check_migrate_button">Koli ümber</string>
+    <string name="notification_migration_failed_title">Andmebaasi ümberkolimine ei õnnestunud</string>
+    <string name="notification_migration_failed_message">Seadistuste kolimisel (%1$d→%2$d) tekkis viga. Klõpsa ja saad näha lisateavet ning võid ka jagada endale logisid.</string>
 </resources>
