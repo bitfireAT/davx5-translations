@@ -579,4 +579,6 @@
     <string name="webdav_mounts_browse_files">Răsfoiește fișiere</string>
     <string name="activity_not_found">Nu s-a găsit nicio aplicație care să execute această acțiune</string>
     <string name="accounts_check_migrate_button">Migrare</string>
+    <string name="notification_migration_failed_title">Migrarea bazei de date a eșuat</string>
+    <string name="notification_migration_failed_message">A apărut o problemă în timpul migrării setărilor de la versiunea %1$d la %2$d. Atinge pentru mai multe informații sau pentru a partaja jurnalele.</string>
 </resources>
