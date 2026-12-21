@@ -558,4 +558,17 @@
     <string name="new_account_system_setting_name">Neues Konto-Sytem</string>
     <string name="new_account_system_setting_summary_on">Neue Konten werden in der Datenbank angelegt (experimentell)</string>
     <string name="new_account_system_setting_summary_off">Neue Konten werden als Android-Konten angelegt (überholt)</string>
+    <string name="activity_not_found">Keine App zum Ausführen dieser Aktion gefunden</string>
+    <string name="notification_migration_failed_title">Migration der Datenbank ist fehlgeschlagen</string>
+    <string name="notification_migration_failed_message">Es gab ein Problem beim Wechseln der Einstellungen von Version %1$d zu %2$d. Tippen sie für mehr Informationen oder zum Teilen von Protokollen.</string>
+    <string name="accounts_check_action">Android-Konten prüfen</string>
+    <string name="accounts_check_problems">Einige Android-Konten sind zu nicht vorhandenen App-Konten verknüpft.</string>
+    <plurals name="accounts_check_problems_count">
+        <item quantity="one">%d Android-Konto ist zu einem nicht vorhandenen App-Konto verknüpft.</item>
+        <item quantity="other">%d Android-Konten sind zu nicht vorhandenen App-Konten verknüpft.</item>
+    </plurals>
+    <string name="accounts_check_android_account_name_taken">Es gibt bereits ein Android-Konto mit diesem Namen.</string>
+    <string name="accounts_check_show">Zeigen</string>
+    <string name="accounts_check_migrate_button">Migrieren</string>
+    <string name="webdav_mounts_browse_files">Dateien durchsuchen</string>
 </resources>
