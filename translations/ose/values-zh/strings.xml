@@ -563,4 +563,6 @@
     <string name="accounts_check_show">显示</string>
     <string name="activity_not_found">未找到执行此操作的应用</string>
     <string name="accounts_check_migrate_button">迁移</string>
+    <string name="notification_migration_failed_title">数据库迁移失败</string>
+    <string name="notification_migration_failed_message">将设置从 %1$d 版迁移到 %2$d 版时有一个问题。轻按获取更多信息或分享日志。</string>
 </resources>
