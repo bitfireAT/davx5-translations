@@ -580,4 +580,7 @@
     <string name="new_account_system_setting_name">Nuevo sistema de cuentas</string>
     <string name="new_account_system_setting_summary_on">Las cuentas nuevas se crean en la base de datos (experimental)</string>
     <string name="new_account_system_setting_summary_off">Las cuentas nuevas se crean como cuentas de Android (heredado)</string>
+    <string name="notification_migration_failed_title">Error al migrar la base de datos</string>
+    <string name="notification_migration_failed_message">Hubo un problema al migrar los ajustes de la versión %1$d a la %2$d. Toca para obtener más información o compartir los registros.</string>
+    <string name="accounts_check_migrate_button">Migrar</string>
 </resources>
