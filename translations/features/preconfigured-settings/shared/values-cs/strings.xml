@@ -1,3 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="preconfigured_settings_login_type_preconfigured">Přihlásit se pomocí QR nebo připojovacího profilu</string>
+    <string name="preconfigured_settings_profile_url">Adresa konfigurace</string>
+    <string name="preconfigured_settings_profile_url_help">Váš poskytovatel serveru by vám měl poskytnout adresu předběžné konfigurace.</string>
+    <string name="preconfigured_settings_scan_qr">Načíst QR kód</string>
+    <string name="preconfigured_settings_error_no_uri">QR kód neobsahuje platnou adresu URL</string>
+    <string name="preconfigured_settings_error_no_config_url">Adresa URL QR kódu není platnou adresou URL konfigurace</string>
+    <string name="preconfigured_settings_error_invalid_schema">Adresa URL QR kódu má neznámé schéma</string>
 </resources>
