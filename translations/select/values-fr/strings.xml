@@ -17,4 +17,8 @@
     <string name="scan_qr">Scanner un QR Code</string>
     <string name="select_welcome_slogan_sync_your">Synchronisez vos</string>
     <string name="select_welcome_title_davx5">DAVx⁵</string>
+    <string name="select_welcome_title_welcome_to">Bienvenu à</string>
+    <string name="select_welcome_title_select">Sélectionner</string>
+    <string name="select_welcome_logo_description">Logo de sélection DAVx⁵</string>
+    <string name="select_welcome_illustration_description">Personne marchant à coté d\'un grand smartphone avec des icônes de synchronisation</string>
 </resources>
