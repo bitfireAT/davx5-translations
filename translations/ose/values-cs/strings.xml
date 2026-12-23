@@ -587,4 +587,6 @@
     <string name="accounts_check_android_account_name_taken">Účet systému Android s tímto jménem již existuje.</string>
     <string name="accounts_check_show">Zobrazit</string>
     <string name="accounts_check_migrate_button">Migrovat</string>
+    <string name="notification_migration_failed_title">Migrace databáze selhala</string>
+    <string name="notification_migration_failed_message">Během migrace nastavení z verze %1$d na verzi %2$d došlo k problému. Klepněte pro více informací nebo sdílení protokolů.</string>
 </resources>
