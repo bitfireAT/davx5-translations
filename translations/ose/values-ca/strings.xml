@@ -578,4 +578,6 @@
     <string name="accounts_check_show">Mostra</string>
     <string name="activity_not_found">No s\'ha trobat cap aplicació per efectuar aquesta acció</string>
     <string name="accounts_check_migrate_button">Migra</string>
+    <string name="notification_migration_failed_title">Ha fallat la migració de la base de dades</string>
+    <string name="notification_migration_failed_message">S\'ha produït un problema en migrar la configuració de la versió %1$d a la %2$d. Toqueu per obtenir més informació o compartir els registres.</string>
 </resources>
