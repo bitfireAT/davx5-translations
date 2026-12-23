@@ -27,4 +27,15 @@
     <string name="purchase_failed">Achat échoué</string>
     <string name="network_problems">Problèmes réseaux, ré-essayez plus tard.</string>
     <string name="nav_feedback_inapp_didnt_appear">L\'avis dans l\'application n\'apparait pas ?</string>
+    <string name="badge_consumption_action">Appuyer pour consommer</string>
+    <string name="badge_consumption_message">La consommation retirera ce badge de votre bibliothèque et montrera une animation sympa. Cela vous permettra d\'acheter à nouveau ce badge et de continuer à nous soutenir.</string>
+    <string name="badge_consumption_warning">La consommation ne peut être annulée et vous permettra de gagner à nouveau ce badge.</string>
+    <string name="badge_consumption_content_description">Badge gagné. Appuyer pour le consommer</string>
+    <string name="badge_consumption_success_zero">Vous avez consommé tous les %1$s.</string>
+    <plurals name="badge_consumption_success_multiple">
+        <item quantity="one">Vous avez consommé un %1$s.%2$d badge restant.</item>
+        <item quantity="many">Vous avez consommé un %1$s.%2$d badges restant.</item>
+        <item quantity="other">Vous avez consommé un %1$s.%2$d badges restant.</item>
+    </plurals>
+    <string name="test_github_workflow">Tester le workflow GitHub</string>
 </resources>
