@@ -17,7 +17,7 @@
     <string name="nav_feedback_scroll_to_reviews">Faire défiler jusqu’aux avis pour envoyer un retour</string>
     <string name="about_flavor_info">Cette version n’est distribuable que par le Google Play.</string>
     <plurals name="you_earned_badges">
-        <item quantity="one">Vous avez gagné un badge, merci !</item>
+        <item quantity="one">Vous avez gagné %d badge, merci !</item>
         <item quantity="many">Vous avez gagné %d badges, merci !</item>
         <item quantity="other">Vous avez gagné %d badges, merci !</item>
     </plurals>
