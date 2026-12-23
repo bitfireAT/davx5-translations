@@ -1,3 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="preconfigured_settings_login_type_preconfigured">Connecter avec un QR code ou un profil</string>
+    <string name="preconfigured_settings_profile_url">Configurer l\'URL</string>
+    <string name="preconfigured_settings_profile_url_help">Votre fournisseur de serveur doit vous donner une url de pré-configuration.</string>
+    <string name="preconfigured_settings_scan_qr">Scanner le QR code</string>
+    <string name="preconfigured_settings_error_no_uri">Le QR code ne contient par d\'URL valide</string>
+    <string name="preconfigured_settings_error_no_config_url">L\'URL de ce QR code n\'est pas une URL de configuration valide</string>
+    <string name="preconfigured_settings_error_invalid_schema">L\'URL de votre QR code a un schéma inconnu</string>
 </resources>
