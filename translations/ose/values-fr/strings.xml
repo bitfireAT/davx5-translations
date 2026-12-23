@@ -304,7 +304,7 @@
     <string name="settings_sync_time_range_past">Limite des évènements passés</string>
     <string name="settings_sync_time_range_past_none">Tous les évènements seront synchronisés</string>
     <plurals name="settings_sync_time_range_past_days">
-        <item quantity="one">Les évènements passés de plus d’un jour seront ignorés</item>
+        <item quantity="one">Les évènements passés de plus de %d jour seront ignorés</item>
         <item quantity="many">Les événements passés de plus de %d jours seront ignorés</item>
         <item quantity="other">Les événements passés de plus de %d jours seront ignorés</item>
     </plurals>
@@ -480,7 +480,7 @@
         <item quantity="many">%d suppressions non synchronisées</item>
         <item quantity="other">%d suppressions non synchronisées</item>
     </plurals>
-    <string name="app_settings_distrust_system_certs_dialog_message">Si ce paramètre est actif, les certificats systèmes ne sont pas considérés de confiance. Cela signifie que vous devrez accepter manuellement chaque certificat (de même quand le serveur renouvelle son certificat) ou la configuration et la synchronisation du compte ne fonctionnera pas.</string>
+    <string name="app_settings_distrust_system_certs_dialog_message">Quand ce paramètre est actif, les certificats systèmes ne sont pas considérés de confiance. Cela signifie que vous devrez accepter manuellement chaque certificat (y compris lors de leur renouvellement du certificat du serveur) sans quoi la configuration et la synchronisation du compte ne fonctionneront pas.</string>
     <string name="permissions_local_network_title">Autorisation d’accès au réseau local</string>
     <string name="permissions_local_network_status_off">Accès au réseau local refusé</string>
     <string name="permissions_local_network_status_on">Accès au réseau local accordé</string>
@@ -552,7 +552,7 @@
     <string name="permissions_contacts_manage_toast">Sélectionnez %1$s et activer l’accès</string>
     <string name="debug_info_view_remote_resource">Voir</string>
     <string name="app_settings_experimental_title">Expérimental</string>
-    <string name="accounts_check_title">Contrôler et réparer les comptes</string>
+    <string name="accounts_check_title">Comptes Android</string>
     <string name="accounts_check_summary">Affiche l\'état des comptes Android</string>
     <string name="accounts_check_explanation"><![CDATA[%1$s utilise les comptes Android pour rendre disponibles vos contacts, agendas et tâches aux autres applications. Dès qu\'un compte d\'application est synchronisé, %1$s crée un compte Android qui y est lié. Les comptes créés par des versions précédentes de %1$s sont des comptes hérités qui sont aussi des comptes Android. <a href="%2$s">Le manuel</a> explique chaque état et comment exporter vos données.]]></string>
     <string name="accounts_check_status">État des comptes Android</string>
@@ -565,4 +565,19 @@
     <string name="new_account_system_setting_name">Paramètre expérimental cert4android : nouveau compte système</string>
     <string name="new_account_system_setting_summary_on">Les nouveaux comptes sont créés dans la base de données (expérimental)</string>
     <string name="new_account_system_setting_summary_off">Les nouveaux comptes sont créés en tant que comptes Android (hérité)</string>
+    <string name="activity_not_found">Pas d\'application trouvée pour réaliser cette action</string>
+    <string name="notification_migration_failed_message">Il y a eu un problème lors du changement des réglages de la version %1$d à la version %2$d. Taper pour avoir plus d\'information ou partager le journal d\'événements.</string>
+    <string name="notification_migration_failed_title">La migration de la base de données a échoué</string>
+    <string name="accounts_check_problems">Des comptes Android sont liés à des comptes d\'application qui n\'existent pas.</string>
+    <plurals name="accounts_check_problems_count">
+        <item quantity="one">%d compte Android lié à un compte d\'application qui n\'existe pas.</item>
+        <item quantity="many">%d comptes Android liés à des comptes d\'application qui n\'existent pas.</item>
+        <item quantity="other">%d comptes Android lié à des comptes d\'application qui n\'existent pas.</item>
+    </plurals>
+    <string name="accounts_check_android_account_name_taken">Il y a déjà un compte Android avec ce nom.</string>
+    <string name="accounts_check_show">Montrer</string>
+    <string name="accounts_check_action">Vérifier les comptes Android</string>
+    <string name="accounts_check_delete_text"><![CDATA[Les données locales du compte Android %1$s (des calendriers et des listes de tache par exemple) seront supprimées de cet appareil. Assurez-vous d\'avoir une <a href="%2$s">sauvegarde</a> des données qui vous sont nécessaires.]]></string>
+    <string name="accounts_check_migrate_button">Migrer</string>
+    <string name="webdav_mounts_browse_files">Parcourir les fichiers</string>
 </resources>
