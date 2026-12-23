@@ -1,3 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="preconfigured_settings_external_scanner_error_no_app_found">Nepodařilo se najít kompatibilní čtečků QR kódů ke spuštění. Zkuste ručně spustit aplikaci s funkcí skenování QR kódů.</string>
 </resources>
