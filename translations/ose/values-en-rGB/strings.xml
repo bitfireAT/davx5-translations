@@ -394,4 +394,12 @@
     <string name="app_settings_distrust_system_certs_dialog_message">If this setting is active, system certificates are not considered trustworthy. This means that you will have to manually accept every certificate (also when the server renews its certificate), or account setup and sync will not work.</string>
     <string name="notification_channel_user_interaction">User Interaction</string>
     <string name="notification_channel_user_interaction_desc">User interaction required. A problem or issue has to be addressed manually.</string>
+    <string name="app_settings_unifiedpush_no_endpoint">No endpoint configured</string>
+    <string name="app_settings_unifiedpush_distributor_fcm">FCM (Google Play)</string>
+    <string name="app_settings_push_enabled_summary">On, %s</string>
+    <string name="app_settings_push_title">Push</string>
+    <string name="app_settings_push_default_distributor_text">(system default)</string>
+    <string name="app_settings_push_select_default_distributor_description">There are multiple UnifiedPush Distributor Apps installed. You can set a system-wide default here, so other UnifiedPush-enabled apps don\'t have to ask which one to use.</string>
+    <string name="login_no_client_certificate_optional">No client certificate (optional)</string>
+    <string name="login_client_certificate_selected">Client certificate: %s</string>
 </resources>
