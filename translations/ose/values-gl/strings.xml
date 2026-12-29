@@ -50,6 +50,7 @@
     <string name="intro_open_source_dont_show">Non mo lembres durante</string>
     <plurals name="intro_open_source_dont_show_months">
         <item quantity="one">%d mes</item>
+        <item quantity="many">%d meses</item>
         <item quantity="other">%d meses</item>
     </plurals>
     <string name="intro_next">Seguinte</string>
@@ -313,14 +314,16 @@
     <string name="settings_sync_time_range_past">Límite temporal para eventos pasados</string>
     <string name="settings_sync_time_range_past_none">Sincronizaranse todos os eventos</string>
     <plurals name="settings_sync_time_range_past_days">
-        <item quantity="one">Eventos anteriores a un día serán ignorados</item>
-        <item quantity="other">Eventos anteriores a %d días serán ignorados</item>
+        <item quantity="one">Vanse ignorar os eventos anteriore a un día</item>
+        <item quantity="many">Vanse ignorar os eventos anteriores a %d días</item>
+        <item quantity="other">Vanse ignorar os eventos anteriores a %d días</item>
     </plurals>
     <string name="settings_sync_time_range_past_message">Eventos anteriores a máis dos días indicados serán ignorados (podería ser 0). Deixar en branco para sincronizar todos os eventos.</string>
     <string name="settings_default_alarm">Alarma por omisión</string>
     <plurals name="settings_default_alarm_on">
-        <item quantity="one">Alarma por omisión un minuto antes do evento</item>
-        <item quantity="other">Alarma por omisión %d minutos antes do evento</item>
+        <item quantity="one">Alarma predeterminada un minuto antes do evento</item>
+        <item quantity="many">Alarma predeterminada %d minutos antes do evento</item>
+        <item quantity="other">Alarma predeterminada %d minutos antes do evento</item>
     </plurals>
     <string name="settings_default_alarm_off">Non se crearon alarmas por omisión</string>
     <string name="settings_default_alarm_message">Se deben ser creadas as alarmas por omisión para eventos sen alarma: o número de minutos desexado antes do evento. Deixar baleiro para desactivar alarmas por omisión.</string>
@@ -480,18 +483,22 @@
     <string name="collection_synced_items_title">Número de elementos locais</string>
     <plurals name="collection_synced_items_total">
         <item quantity="one">%1$d elemento en %2$s</item>
+        <item quantity="many">%1$d elementos en %2$s</item>
         <item quantity="other">%1$d elementos en %2$s</item>
     </plurals>
     <plurals name="collection_synced_items_modified">
         <item quantity="one">├ %d modificación non sincronizada</item>
+        <item quantity="many">├ %d modificacións non sincronizadas</item>
         <item quantity="other">├ %d modificacións non sincronizadas</item>
     </plurals>
     <plurals name="collection_synced_items_deleted">
         <item quantity="one">└ %d eliminación non sincronizada</item>
+        <item quantity="many">└ %d eliminacións non sincronizadas</item>
         <item quantity="other">└ %d eliminacións non sincronizadas</item>
     </plurals>
     <plurals name="collection_synced_items_past_event_time_limit">
         <item quantity="one">Elementos anteriores a %d día non están sincronizados (ver axustes da conta).</item>
+        <item quantity="many">Elementos anteriores a %d días non están sincronizados (ver axustes da conta).</item>
         <item quantity="other">Elementos anteriores a %d días non están sincronizados (ver axustes da conta).</item>
     </plurals>
     <string name="login_invalid_use_case">Tipo de uso non válido</string>
@@ -533,8 +540,9 @@
     <string name="collection_disable_sync_title">Desactivar a sincronización?</string>
     <string name="collection_disable_sync_warning">Ao desactivar a sincronización vas eliminar os datos locais para esta colección (%s) no dispositivo. Os datos no sevidor non se ven afectados.</string>
     <plurals name="collection_disable_sync_unsynced_changes">
-        <item quantity="one">%d cambio local adicional non se subeu aínda ao servidor e vaise perder!</item>
-        <item quantity="other">%d cambios locais adicionais aínda non se subiron ao servidor e vanse perder!</item>
+        <item quantity="one">%d cambio local adicional non se enviou aínda ao servidor e vaise perder!</item>
+        <item quantity="many">%d cambios locais adicionais non se enviaron aínda ao servidor e vanse perder!</item>
+        <item quantity="other">%d cambios locais adicionais non se enviaron aínda ao servidor e vanse perder!</item>
     </plurals>
     <string name="collection_disable_sync_confirm">Apagar</string>
     <string name="permissions_contacts_manage_toast">Selecciona %1$s e activa o acceso</string>
@@ -570,4 +578,7 @@
     <string name="accounts_check_android_account_name_taken">Xa hai unha conta Android con este nome.</string>
     <string name="accounts_check_show">Mostrar</string>
     <string name="webdav_mounts_browse_files">Ver ficheiros</string>
+    <string name="notification_migration_failed_title">Fallou a migración da base de datos</string>
+    <string name="notification_migration_failed_message">Houbo unha incidencia ao intentar migrar os axustes da versión %1$d á versión %2$d. Toca para ter máis info e compartir o rexistro.</string>
+    <string name="accounts_check_migrate_button">Migrar</string>
 </resources>
