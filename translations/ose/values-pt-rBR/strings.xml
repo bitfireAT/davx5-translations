@@ -577,4 +577,7 @@
     <string name="new_account_system_setting_name">Nova conta do sistema</string>
     <string name="new_account_system_setting_summary_on">Novas contas são criadas em um banco de dados (experimental)</string>
     <string name="new_account_system_setting_summary_off">Novas contas são criadas como contas do Android (legacy)</string>
+    <string name="notification_migration_failed_title">Migração do banco de dados falhou</string>
+    <string name="notification_migration_failed_message">Houve um erro ao migrar as configurações da versão %1$d para a %2$d. Toque para receber mais informações ou compartilhar os registros.</string>
+    <string name="accounts_check_migrate_button">Migrar</string>
 </resources>
