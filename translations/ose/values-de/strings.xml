@@ -414,7 +414,7 @@
     <string name="debug_info_logs_subtitle">Ausführliches Protokoll verfügbar</string>
     <string name="debug_info_logs_view">Logs anzeigen</string>
     <string name="debug_info_copy_remote_url">URL kopieren</string>
-    <string name="debug_info_view_local_resource">Ressource überprüfen</string>
+    <string name="debug_info_view_local_resource">Anzeigen</string>
     <string name="debug_info_privacy_warning_title">Datenschutzhinweis</string>
     <string name="debug_info_privacy_warning_description">Protokolle und Debug-Informationen können private Daten enthalten. Seien Sie sich dessen bewusst, wenn Sie diese öffentlich weitergeben.</string>
     <string name="debug_info_can_not_view_resource">Ressource kann nicht angezeigt werden</string>
@@ -539,7 +539,7 @@
     <string name="debug_info_find_help_manual_action">Handbuch öffnen</string>
     <string name="permissions_contacts_manage_toast">%1$s wählen und Zugang aktivieren</string>
     <string name="app_settings_experimental_title">Experimentell</string>
-    <string name="accounts_check_title">Konten prüfen und reparieren</string>
+    <string name="accounts_check_title">Android Konten</string>
     <string name="accounts_check_summary">Status der Android-Konten anzeigen</string>
     <string name="accounts_check_explanation"><![CDATA[%1$s verwendet Android-Konten, um deine Kontakte, Kalender und Aufgaben für andere Apps verfügbar zu machen. Sobald ein App-Konto synchronisiert wird, erstellt %1$s ein Android-Konto, das mit diesem verknüpft ist. Konten, die mit älteren Versionen von %1$s erstellt wurden, sind sogenannte Legacy-Konten, die ausschließlich aus einem Android-Konto bestehen. <a href="%2$s">Das Handbuch</a> erklärt jeden Status und wie man Daten exportieren kann.]]></string>
     <string name="accounts_check_status">Status der Android-Konten</string>
